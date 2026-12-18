@@ -69,7 +69,7 @@ body{margin:0;background:#fff}
 .pyr26 .pyr-hero-text p{margin-top:24px;font-size:clamp(17px,1.25vw,18px);color:var(--ice);max-width:30em}
 
 /* Language switcher: a cross of two thin lines. The square marks the current language, as in the logo. */
-.pyr26 .pyr-langs{position:absolute;z-index:2;top:24px;right:max(clamp(20px,5vw,48px),calc(50% - 572px));display:grid;grid-template-columns:1fr 1fr;width:248px}
+.pyr26 .pyr-langs{position:absolute;z-index:2;top:var(--header,24px);right:max(clamp(20px,5vw,48px),calc(50% - 572px));display:grid;grid-template-columns:1fr 1fr;width:248px}
 .pyr26 .pyr-langs::before,.pyr26 .pyr-langs::after{content:"";position:absolute;background:rgba(255,255,255,.6);pointer-events:none}
 .pyr26 .pyr-langs::before{left:50%;top:0;bottom:0;width:1px}
 .pyr26 .pyr-langs::after{top:50%;left:0;right:0;height:1px}
@@ -161,7 +161,7 @@ body{margin:0;background:#fff}
 .pyr26 .pyr-photo::after{width:12%;height:12%;right:-6%;bottom:-6%;background:var(--sky);transform:translate(calc((1 - var(--p,1))*-320%),calc((1 - var(--p,1))*120%))}
 .pyr26 .pyr-quote blockquote p+p{margin-top:18px}
 .pyr26 .pyr-quote .pyr-lead{font-size:clamp(19px,1.6vw,23px);line-height:1.45;font-weight:400;margin-bottom:22px;text-wrap:pretty}
-.pyr26 .pyr-quote figcaption{margin-top:28px;color:var(--soft);font-size:16px;text-align:left}
+.pyr26 .pyr-quote figcaption{font-style:normal;margin-top:28px;color:var(--soft);font-size:16px;text-align:left}
 .pyr26 .pyr-quote figcaption strong{color:var(--ink)}
 
 .pyr26 .pyr-vision,.pyr26 .pyr-vision .pyr-pin{background:var(--blue);color:#fff}
@@ -242,7 +242,7 @@ body{margin:0;background:#fff}
   .pyr26{font-size:17px}
   .pyr26 .pyr-hero-text{top:auto;bottom:9%;width:auto;right:20px;transform:none}
   .pyr26 .pyr-hero-text p{margin-top:16px}
-  .pyr26 .pyr-langs{width:116px;top:16px;right:20px}
+  .pyr26 .pyr-langs{width:116px;top:var(--header,16px);right:20px}
   .pyr26 .pyr-langs a{height:44px}
   .pyr26 .pyr-langs span{display:none}
   .pyr26 .pyr-langs abbr{display:inline}
