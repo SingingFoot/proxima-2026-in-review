@@ -115,10 +115,12 @@
   });
   function map(c, toBr, toUs) {
     var g = fit(c), x = g.x, w = g.w, h = g.h, m = g.small;
-    var fx = m ? w / 2 : w * 0.69, fy = m ? h * 0.3 : h / 2;
+    /* on phones the map of the United States stays above its text, however long the text is */
+    var usText = $$('.pyr-map .pyr-cap')[2].offsetTop, end = mix(h * 0.62, Math.min(h * 0.62, usText), toUs);
+    var fx = m ? w / 2 : w * 0.69, fy = m ? mix(h * 0.3, Math.min(h * 0.3, usText * 0.5), toUs) : h / 2;
     var v0 = [m ? 58 : 72, m ? 27 : 26, m ? w / 92 : w * 0.76 / 144];
     var vb = [51, 35.5, m ? Math.min(w / 24, h * 0.5 / 22) : Math.min(w * 0.5 / 24, h / 25)];
-    var vu = [33.5, 16.5, m ? Math.min(w / 27, h * 0.5 / 18) : Math.min(w * 0.54 / 27, h / 20)];
+    var vu = [33.5, 16.5, m ? Math.min(w / 27, h * 0.5 / 18, usText / 13) : Math.min(w * 0.54 / 27, h / 20)];
     var v = [0, 1, 2].map(function (i) { return mix(mix(v0[i], vb[i], toBr), vu[i], toUs); });
     /* pull back a little while travelling from Brazil to the United States */
     v[2] *= 1 - 0.35 * Math.sin(Math.PI * toUs);
@@ -126,7 +128,7 @@
     cells.forEach(function (q) {
       var X = fx + (q[0] - v[0]) * v[2], Y = fy + (q[1] - v[1]) * v[2];
       if (X < -s || Y < -s || X > w || Y > h) return;
-      var veil = m ? 1 - seg(Y, h * 0.5, h * 0.62) : seg(X, w * 0.36, w * 0.46);
+      var veil = m ? 1 - seg(Y, end - h * 0.1, end - s) : seg(X, w * 0.36, w * 0.46);
       if (!veil) return;
       var on = q[2] === 3 ? 1 - toUs : q[2] === 2 ? 1 - toBr + toUs : 0;
       x.globalAlpha = veil;

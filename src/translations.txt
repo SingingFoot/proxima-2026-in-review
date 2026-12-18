@@ -260,12 +260,15 @@ Built around the way each team works
 Подстраивается под работу каждой команды
 Feito para o jeito de trabalhar de cada equipe
 
-Custom Objects
+Custom Objects: build it yourself
+Кастомні об’єкти: зробіть самі
+Кастомные объекты: сделайте сами
+Objetos personalizados: crie você mesmo
 
-Administrators create their own objects for their company’s processes. The objects also work offline.
-Адміністратори створюють власні об’єкти під процеси своєї компанії. Об’єкти працюють і офлайн.
-Администраторы создают собственные объекты под процессы своей компании. Объекты работают и офлайн.
-Os administradores criam objetos próprios para os processos da empresa. Eles também funcionam offline.
+Need something the CRM doesn’t have yet? Your administrator adds a new object, its fields, and access rights in the settings, with no need to call developers every time. The objects also work offline and in BI reports.
+Бракує чогось у CRM? Ваш адміністратор сам створить у налаштуваннях новий об’єкт, його поля та права доступу, і не треба щоразу звертатися до розробників. Об’єкти працюють і офлайн, і у звітах BI.
+Чего-то не хватает в CRM? Ваш администратор сам создаст в настройках новый объект, его поля и права доступа, и не нужно каждый раз обращаться к разработчикам. Объекты работают и офлайн, и в отчётах BI.
+Falta algo no CRM? O seu administrador cria nas configurações um novo objeto, os campos e os direitos de acesso, sem precisar chamar desenvolvedores toda vez. Os objetos também funcionam offline e nos relatórios de BI.
 
 See examples
 Переглянути приклади
@@ -628,15 +631,15 @@ Read about the feature
 Прочитать о публикации
 Leia sobre a publicação
 
-United States
-США
-США
-Estados Unidos
+Our start in the United States
+Початок роботи у США
+Начало работы в США
+Nosso início nos Estados Unidos
 
-In Philadelphia, we joined more than 300 industry leaders at Reuters Events Pharma Customer Engagement USA. Proxima Research was on the official Expo Tour alongside IBM, and interested companies have already scheduled product demos.
-У Філадельфії ми разом із понад 300 лідерами галузі взяли участь у Reuters Events Pharma Customer Engagement USA. Proxima Research увійшла до офіційного Expo Tour поряд з IBM, а зацікавлені компанії вже запланували демонстрації продукту.
-В Филадельфии мы вместе с более чем 300 лидерами отрасли приняли участие в Reuters Events Pharma Customer Engagement USA. Proxima Research вошла в официальный Expo Tour наряду с IBM, а заинтересованные компании уже запланировали демонстрации продукта.
-Na Filadélfia, estivemos com mais de 300 líderes do setor no Reuters Events Pharma Customer Engagement USA. A Proxima Research fez parte do Expo Tour oficial ao lado da IBM, e empresas interessadas já agendaram demonstrações do produto.
+In Philadelphia, we joined more than 300 industry leaders at Reuters Events Pharma Customer Engagement USA, took part in the official Expo Tour alongside IBM, and scheduled product demos.
+У Філадельфії ми разом із понад 300 лідерами галузі взяли участь у Reuters Events Pharma Customer Engagement USA, увійшли до офіційного Expo Tour поряд з IBM і запланували демонстрації продукту.
+В Филадельфии мы вместе с более чем 300 лидерами отрасли приняли участие в Reuters Events Pharma Customer Engagement USA, вошли в официальный Expo Tour наряду с IBM и запланировали демонстрации продукта.
+Na Filadélfia, estivemos com mais de 300 líderes do setor no Reuters Events Pharma Customer Engagement USA, fizemos parte do Expo Tour oficial ao lado da IBM e agendamos demonstrações do produto.
 
 Read our key takeaways
 Прочитати наші висновки
@@ -896,3 +899,8 @@ How offline work grew this year
 Що нового в офлайн-режимі
 Что нового в офлайн-режиме
 O que há de novo no modo offline
+
+In 2026, we began our work in the US market, led by Roman Shovkun.
+У 2026 році ми почали працювати на ринку США. Цей напрям очолює Роман Шовкун.
+В 2026 году мы начали работать на рынке США. Это направление возглавляет Роман Шовкун.
+Em 2026, começamos a atuar no mercado dos EUA, sob a liderança de Roman Shovkun.

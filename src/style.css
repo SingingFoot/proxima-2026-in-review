@@ -241,6 +241,7 @@
   .pyr26 .pyr-glyph{width:64px;height:64px;align-self:start}
   .pyr26 .pyr-flip .pyr-photo{order:0}
   .pyr26 .pyr-four{grid-template-columns:1fr 1fr}
+  .pyr26 .pyr-big{font-size:clamp(20px,6.6vw,30px)}
   .pyr26 .pyr-track li{width:240px}
   .pyr26 .pyr-track{gap:40px 28px;margin-top:36px}
   .pyr26 .pyr-track li::after{right:-28px}

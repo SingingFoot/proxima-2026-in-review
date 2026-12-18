@@ -223,6 +223,7 @@
   #proxima-2026.pyr26 .pyr-glyph{width:64px;height:64px;align-self:start}
   #proxima-2026.pyr26 .pyr-flip .pyr-photo{order:0}
   #proxima-2026.pyr26 .pyr-four{grid-template-columns:1fr 1fr}
+  #proxima-2026.pyr26 .pyr-big{font-size:clamp(20px,6.6vw,30px)}
   #proxima-2026.pyr26 .pyr-track li{width:240px}
   #proxima-2026.pyr26 .pyr-track{gap:40px 28px;margin-top:36px}
   #proxima-2026.pyr26 .pyr-track li::after{right:-28px}
@@ -327,8 +328,8 @@
   <div class="pyr-wrap">
     <h2>Подстраивается под работу каждой команды</h2>
     <ul class="pyr-rows">
+      <li data-row="objects"><span class="pyr-glyph" aria-hidden="true"></span><h3>Кастомные объекты: сделайте сами</h3><p>Чего-то не хватает в CRM? Ваш администратор сам создаст в настройках новый объект, его поля и права доступа, и не нужно каждый раз обращаться к разработчикам. Объекты работают и офлайн, и в отчётах BI. <a href="https://proximacloudcrm.com/ru/blog/kastomnye-obekty-v-proxima-cloud-crm-primery-i-vektor-razvitiya/">Посмотреть примеры</a></p></li>
       <li data-row="offline"><span class="pyr-glyph" aria-hidden="true"></span><h3>Мобильные приложения работают офлайн</h3><p>На iOS и Android представители планируют и заполняют визиты без интернета. Приложение сохраняет все изменения на устройстве и синхронизирует их, как только появится связь. <a href="https://proximacloudcrm.com/ru/blog/proxima-cloud-crm-19-0-19-1-kastomnye-obekty-oflain-sinkhronizatsiya-i-upravlenie-territoriyami-na-vashikh-usloviyakh/">Что нового в офлайн-режиме</a></p></li>
-      <li data-row="objects"><span class="pyr-glyph" aria-hidden="true"></span><h3>Custom Objects</h3><p>Администраторы создают собственные объекты под процессы своей компании. Объекты работают и офлайн. <a href="https://proximacloudcrm.com/ru/blog/kastomnye-obekty-v-proxima-cloud-crm-primery-i-vektor-razvitiya/">Посмотреть примеры</a></p></li>
       <li data-row="score"><span class="pyr-glyph" aria-hidden="true"></span><h3>Scorecard</h3><p>Единый рейтинг результативности полевых команд на основе взвешенных показателей. Администраторы проверяют новые данные, прежде чем их увидят представители.</p></li>
       <li data-row="geo"><span class="pyr-glyph" aria-hidden="true"></span><h3>GeoForce</h3><p>Команды добавляют на карту собственные слои и балансируют территории в пределах зоны, которую сами на ней обвели.</p></li>
       <li data-row="teams"><span class="pyr-glyph" aria-hidden="true"></span><h3>Встречи в Microsoft Teams</h3><p>Представители создают онлайн-встречу прямо из карточки визита.</p></li>
@@ -405,8 +406,9 @@
         <p><a href="https://proximacloudcrm.com/ru/blog/proxima-cloud-crm-v-smi-brazilii/">Прочитать о публикации</a></p>
       </div>
       <div class="pyr-cap">
-        <h2>США</h2>
-        <p>В Филадельфии мы вместе с более чем 300 лидерами отрасли приняли участие в Reuters Events Pharma Customer Engagement USA. Proxima Research вошла в официальный Expo Tour наряду с IBM, а заинтересованные компании уже запланировали демонстрации продукта.</p>
+        <h2>Начало работы в США</h2>
+        <p>В 2026 году мы начали работать на рынке США. Это направление возглавляет Роман Шовкун.</p>
+        <p>В Филадельфии мы вместе с более чем 300 лидерами отрасли приняли участие в Reuters Events Pharma Customer Engagement USA, вошли в официальный Expo Tour наряду с IBM и запланировали демонстрации продукта.</p>
         <p><a href="https://proximacloudcrm.com/ru/blog/proxima-cloud-crm-rasshiryaet-prisutstvie-v-ssha-klyuchevye-itogi-pharma-customer-engagement-usa-2026/">Прочитать наши выводы</a></p>
       </div>
     </div>
@@ -580,10 +582,12 @@
   });
   function map(c, toBr, toUs) {
     var g = fit(c), x = g.x, w = g.w, h = g.h, m = g.small;
-    var fx = m ? w / 2 : w * 0.69, fy = m ? h * 0.3 : h / 2;
+    /* on phones the map of the United States stays above its text, however long the text is */
+    var usText = $$('.pyr-map .pyr-cap')[2].offsetTop, end = mix(h * 0.62, Math.min(h * 0.62, usText), toUs);
+    var fx = m ? w / 2 : w * 0.69, fy = m ? mix(h * 0.3, Math.min(h * 0.3, usText * 0.5), toUs) : h / 2;
     var v0 = [m ? 58 : 72, m ? 27 : 26, m ? w / 92 : w * 0.76 / 144];
     var vb = [51, 35.5, m ? Math.min(w / 24, h * 0.5 / 22) : Math.min(w * 0.5 / 24, h / 25)];
-    var vu = [33.5, 16.5, m ? Math.min(w / 27, h * 0.5 / 18) : Math.min(w * 0.54 / 27, h / 20)];
+    var vu = [33.5, 16.5, m ? Math.min(w / 27, h * 0.5 / 18, usText / 13) : Math.min(w * 0.54 / 27, h / 20)];
     var v = [0, 1, 2].map(function (i) { return mix(mix(v0[i], vb[i], toBr), vu[i], toUs); });
     /* pull back a little while travelling from Brazil to the United States */
     v[2] *= 1 - 0.35 * Math.sin(Math.PI * toUs);
@@ -591,7 +595,7 @@
     cells.forEach(function (q) {
       var X = fx + (q[0] - v[0]) * v[2], Y = fy + (q[1] - v[1]) * v[2];
       if (X < -s || Y < -s || X > w || Y > h) return;
-      var veil = m ? 1 - seg(Y, h * 0.5, h * 0.62) : seg(X, w * 0.36, w * 0.46);
+      var veil = m ? 1 - seg(Y, end - h * 0.1, end - s) : seg(X, w * 0.36, w * 0.46);
       if (!veil) return;
       var on = q[2] === 3 ? 1 - toUs : q[2] === 2 ? 1 - toBr + toUs : 0;
       x.globalAlpha = veil;
