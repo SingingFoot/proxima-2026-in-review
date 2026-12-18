@@ -51,3 +51,8 @@ https://proximacloudcrm.com/pricing-calculator/
 https://aws.amazon.com/marketplace/pp/prodview-cnrihc6snq6os
 
 https://proximaresearch.com/ai-medrep-trainer/
+
+https://proximacloudcrm.com/blog/proxima-cloud-crm-19-0-19-1-offline-custom-objects-synchronization-and-territory-management-on-your-terms/
+https://proximacloudcrm.com/uk/blog/proxima-cloud-crm-19-0-19-1-kastomni-obiekty-oflain-synkhronizatsiia-ta-upravlinnia-terytoriiamy-na-vashykh-umovakh/
+https://proximacloudcrm.com/ru/blog/proxima-cloud-crm-19-0-19-1-kastomnye-obekty-oflain-sinkhronizatsiya-i-upravlenie-territoriyami-na-vashikh-usloviyakh/
+https://proximacloudcrm.com/pt-br/blog/proxima-cloud-crm-19-0-19-1-objetos-personalizados-offline-sincronizacao-e-gestao-de-territorios-nos-seus-termos/

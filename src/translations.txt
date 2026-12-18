@@ -16,10 +16,10 @@ Proxima Cloud&nbsp;CRM: підсумки 2026&nbsp;року
 Proxima Cloud&nbsp;CRM: итоги 2026&nbsp;года
 Proxima Cloud&nbsp;CRM: retrospectiva de&nbsp;2026
 
-A year of our pharma CRM: new clients, ten major releases, AI in daily field work, and a growing presence in Brazil and the United States.
-Підсумки року нашої CRM для фармацевтичних компаній: нові клієнти, десять великих релізів, AI у щоденній роботі з лікарями та дедалі помітніша присутність у Бразилії та США.
-Итоги года нашей CRM для фармацевтических компаний: новые клиенты, десять крупных релизов, AI в ежедневной работе с врачами и всё более заметное присутствие в Бразилии и США.
-Um ano do nosso CRM farmacêutico: novos clientes, dez grandes versões, IA no dia a dia do campo e uma presença crescente no Brasil e nos Estados Unidos.
+A year of our pharma CRM: 30+ releases for web, iOS, and Android, new clients, AI in daily field work, and a growing presence in Brazil and the United States.
+Підсумки року нашої CRM для фармацевтичних компаній: понад 30 релізів для Web, iOS та Android, нові клієнти, AI у щоденній роботі з лікарями та дедалі помітніша присутність у Бразилії та США.
+Итоги года нашей CRM для фармацевтических компаний: более 30 релизов для Web, iOS и Android, новые клиенты, AI в ежедневной работе с врачами и всё более заметное присутствие в Бразилии и США.
+Um ano do nosso CRM farmacêutico: mais de 30 versões para web, iOS e Android, novos clientes, IA no dia a dia do campo e uma presença crescente no Brasil e nos Estados Unidos.
 
 Language
 Мова
@@ -367,15 +367,15 @@ research agency in Ukraine by volume of marketing research, together with Medica
 исследовательская компания Украины по объёму маркетинговых исследований, вместе с Medical Data Management. Рейтинг за 2025 год.
 agência de pesquisa da Ucrânia em volume de pesquisa de marketing, junto com a Medical Data Management. O ranking é de 2025.
 
-10 releases
-10 релізів
-10 релизов
-10 versões
+30+ releases
+30+ релізів
+30+ релизов
+30+ versões
 
-from version 13 in January to version 22 in December, almost one every month.
-від версії 13 у січні до версії 22 у грудні, майже щомісяця.
-от версии 13 в январе до версии 22 в декабре, почти каждый месяц.
-da versão 13, em janeiro, à versão 22, em dezembro: quase uma por mês.
+ten major versions, with updates and fixes between them. Every major version came out on all three platforms: web, iOS, and Android.
+десять основних версій, а між ними оновлення та виправлення. Кожна основна версія вийшла на всіх трьох платформах: Web, iOS та Android.
+десять основных версий, а между ними обновления и исправления. Каждая основная версия вышла на всех трёх платформах: Web, iOS и Android.
+dez versões principais, com atualizações e correções entre elas. Cada versão principal saiu nas três plataformas: web, iOS e Android.
 
 5 minutes
 5 хвилин
@@ -881,3 +881,18 @@ From large conferences to small local meetings. We will announce the dates.
 Від великих конференцій до невеликих локальних зустрічей. Дати повідомимо згодом.
 От крупных конференций до небольших локальных встреч. Даты сообщим позже.
 De grandes conferências a pequenos encontros locais. Divulgaremos as datas.
+
+Mobile apps that work offline
+Мобільні застосунки працюють офлайн
+Мобильные приложения работают офлайн
+Aplicativos móveis que funcionam offline
+
+On iOS and Android, representatives plan and record calls without an internet connection. The app saves every change on the device and syncs it when the connection is back.
+На iOS та Android представники планують і заповнюють візити без інтернету. Застосунок зберігає всі зміни на пристрої та синхронізує їх, щойно з’явиться зв’язок.
+На iOS и Android представители планируют и заполняют визиты без интернета. Приложение сохраняет все изменения на устройстве и синхронизирует их, как только появится связь.
+No iOS e no Android, os representantes planejam e registram visitas sem internet. O aplicativo salva cada alteração no dispositivo e sincroniza tudo quando a conexão volta.
+
+How offline work grew this year
+Що нового в офлайн-режимі
+Что нового в офлайн-режиме
+O que há de novo no modo offline
