@@ -55,41 +55,29 @@
     x.globalAlpha = 1;
   }
 
-  /* ---------- 2. The same 46 squares: clients, score, releases ---------- */
-  var MONTHS = ['Jan', 'Mar', 'Apr', 'May', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-  function squares(c, a, b, d) {
+  /* ---------- 2. The same 46 squares: clients, score ---------- */
+  function squares(c, a, b) {
     var g = fit(c), x = g.x, w = g.w, h = g.h, N = 46;
     var cols = w > h * 1.15 ? 8 : 7, rows = Math.ceil(N / cols);
     var pitch = Math.min(w / cols, h * 0.86 / rows), gx = (w - pitch * cols) / 2, gy = (h - pitch * rows) / 2;
     var bp = Math.min(w / 5, h * 0.8 / 2), bx = (w - bp * 5) / 2, by = (h - bp * 2) / 2;
-    var sp = w / 10, st = Math.min(sp, (h * 0.8) / 10), sy = (h + st * 10) / 2 - 8;
     for (var i = N - 1; i >= 0; i--) {
       var lag = i / N * 0.45, k = i % 10;
-      var ta = ease(clamp(a * 1.45 - lag, 0, 1)), tb = ease(clamp(b * 1.45 - k / 10 * 0.45, 0, 1)), td = ease(clamp(d * 1.45 - k / 10 * 0.45, 0, 1));
+      var ta = ease(clamp(a * 1.45 - lag, 0, 1)), tb = ease(clamp(b * 1.45 - k / 10 * 0.45, 0, 1));
       var s0 = pitch * (0.15 + 0.35 * rnd(i)), s1 = pitch * 0.84;
       var X = mix(rnd(i + 7) * w, gx + (i % cols) * pitch + pitch * 0.08, ta);
       var Y = mix(rnd(i + 31) * h, gy + Math.floor(i / cols) * pitch + pitch * 0.08, ta), S = mix(s0, s1, ta);
       X = mix(X, bx + (k % 5) * bp + bp * 0.06, tb); Y = mix(Y, by + Math.floor(k / 5) * bp + bp * 0.06, tb); S = mix(S, bp * 0.88, tb);
-      var s2 = Math.min(sp * 0.82, st * 0.92 + 8);
-      X = mix(X, k * sp + (sp - s2) / 2, td); Y = mix(Y, sy - (k + 1) * st, td); S = mix(S, s2, td);
       x.globalAlpha = mix(0.35, 1, ta);
       x.fillStyle = rnd(i + 61) > 0.72 && b < 0.5 ? SKY : BLUE;
       if (k === 9) {
-        x.fillStyle = b < 0.02 ? BLUE : mixCol([7, 109, 176], [207, 227, 239], tb * (1 - td));
-        if (td === 1) x.fillStyle = SKY;
+        x.fillStyle = b < 0.02 ? BLUE : mixCol([7, 109, 176], [207, 227, 239], tb);
       }
       x.fillRect(X, Y, S, S);
-      if (td > 0.6 && i === k) {
-        x.globalAlpha = seg(td, 0.6, 1); x.textAlign = 'center';
-        x.fillStyle = WHITE; x.font = '700 ' + Math.round(clamp(S * 0.42, 11, 22)) + 'px ' + FONT; x.textBaseline = 'middle';
-        labels.push([String(13 + k), X + S / 2, Y + S / 2 + 1, x.font, WHITE, x.globalAlpha]);
-        labels.push([MONTHS[k], X + S / 2, Y + S + (g.small ? 12 : 16), '400 ' + (g.small ? 12 : 16) + 'px ' + FONT, '#55606b', x.globalAlpha]);
-      }
     }
-    labels.forEach(function (l) { x.globalAlpha = l[5]; x.font = l[3]; x.fillStyle = l[4]; x.fillText(l[0], l[1], l[2]); });
-    labels.length = 0; x.globalAlpha = 1;
+    x.globalAlpha = 1;
   }
-  var labels = [], FONT = getComputedStyle(root).fontFamily;
+  var FONT = getComputedStyle(root).fontFamily;
   function mixCol(a, b, t) { return 'rgb(' + a.map(function (v, i) { return Math.round(mix(v, b[i], t)); }).join(',') + ')'; }
 
   /* ---------- 3. World map in squares ---------- */
@@ -194,10 +182,10 @@
       t.style.opacity = o; t.style.translate = '0 ' + -(1 - o) * 32 + 'px'; t.style.visibility = o > 0 ? 'visible' : 'hidden';
     },
     squares: function (s, p) {
-      var a = seg(p, 0, 0.14), b = seg(p, 0.36, 0.48), d = seg(p, 0.7, 0.82);
-      squares(s.canvas, a, b, d);
+      var a = seg(p, 0, 0.22), b = seg(p, 0.52, 0.72);
+      squares(s.canvas, a, b);
       counter.textContent = Math.round(46 * ease(a));
-      show(s.caps, b + d);
+      show(s.caps, b);
     },
     voice: function (s, p) {
       var t = seg(p, 0.08, 0.78);
@@ -247,7 +235,7 @@
 
   function near(el, from, len) { var v = window.innerHeight; return clamp((v * from - el.getBoundingClientRect().top) / (v * len), 0, 1); }
   /* blocks outside the pinned scenes: neighbours follow each other with a short delay */
-  var blocks = $$('.pyr-ai .pyr-three>div,.pyr-product h2,.pyr-rows li,.pyr-trust h2,.pyr-line li,.pyr-facts h2,.pyr-four li,.pyr-buy h2,.pyr-buy .pyr-three>div,.pyr-quotes .pyr-photo,.pyr-quotes blockquote p,.pyr-quotes figcaption,.pyr-cta .pyr-wrap>*,.pyr-people h2,.pyr-reel');
+  var blocks = $$('.pyr-feats-head,.pyr-feats-list li,.pyr-ai .pyr-three>div,.pyr-product h2,.pyr-rows li,.pyr-trust h2,.pyr-line li,.pyr-facts h2,.pyr-four li,.pyr-buy h2,.pyr-buy .pyr-three>div,.pyr-quotes .pyr-photo,.pyr-quotes blockquote p,.pyr-quotes figcaption,.pyr-cta .pyr-wrap>*,.pyr-people h2,.pyr-reel');
   if (!still) blocks.forEach(function (e) {
     e.classList.add('pyr-in');
     if (e.matches('.pyr-three>div,.pyr-four li,.pyr-cta .pyr-wrap>*')) e.style.setProperty('--d', Array.prototype.indexOf.call(e.parentNode.children, e) * 0.1 + 's');
@@ -293,7 +281,7 @@
   function stills() {
     hero(scenes.hero.canvas, 0);
     scenes.hero.pin.style.height = '100vh';
-    [['squares', squares, [[1, 0, 0], [1, 1, 0], [1, 1, 1]]], ['map', map, [[0, 0], [1, 0], [1, 1]]]].forEach(function (d) {
+    [['squares', squares, [[1, 0], [1, 1]]], ['map', map, [[0, 0], [1, 0], [1, 1]]]].forEach(function (d) {
       scenes[d[0]].caps.forEach(function (cap, i) {
         var box = $('.pyr-still', cap);
         if (!box) {
