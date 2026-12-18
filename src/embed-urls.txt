@@ -1,0 +1,12 @@
+# Addresses of the four pages on proximaresearch.com, used by the language switcher in embed/.
+# These are suggestions: create the pages at these addresses or write the real ones here, then run python3 src/build.py
+en https://proximaresearch.com/ua/en/2026-in-review/
+uk https://proximaresearch.com/ua/ua/2026-in-review/
+ru https://proximaresearch.com/kz/ru/2026-in-review/
+pt https://proximaresearch.com/br/pt/2026-in-review/
+
+# The same four pages as posts in the blog on proximacloudcrm.com, used in embed/proxima-2026-blog-*.html
+blog-en https://proximacloudcrm.com/blog/proxima-cloud-crm-2026-in-review/
+blog-uk https://proximacloudcrm.com/uk/blog/proxima-cloud-crm-2026-in-review/
+blog-ru https://proximacloudcrm.com/ru/blog/proxima-cloud-crm-2026-in-review/
+blog-pt https://proximacloudcrm.com/pt-br/blog/proxima-cloud-crm-2026-in-review/

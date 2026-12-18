@@ -1,0 +1,883 @@
+# Four lines per text: English, Ukrainian, Russian, Brazilian Portuguese. Blank line between texts.
+# The first line must match src/fragment.html exactly. One line alone: the text is the same in all languages.
+
+Pharma CRM: Proxima Cloud CRM, 2026 in review
+CRM для фармацевтичних компаній: Proxima Cloud CRM, 2026 рік
+CRM для фармацевтических компаний: Proxima Cloud CRM, 2026 год
+CRM farmacêutico: Proxima Cloud CRM, retrospectiva de 2026
+
+Proxima Cloud CRM, a pharma CRM with AI, in 2026: 46 new clients, 160+ new features, AWS awards, and growth in Brazil and the United States.
+Proxima Cloud CRM, фарма CRM з AI, у 2026 році: 46 нових клієнтів, понад 160 нових функцій, нагороди AWS, розвиток у Бразилії та США.
+Proxima Cloud CRM, фарма CRM с AI, в 2026 году: 46 новых клиентов, более 160 новых функций, награды AWS, развитие в Бразилии и США.
+Proxima Cloud CRM, o CRM farmacêutico com IA, em 2026: 46 novos clientes, mais de 160 novidades, prêmios da AWS e crescimento no Brasil e nos EUA.
+
+Proxima Cloud&nbsp;CRM: 2026&nbsp;in&nbsp;review
+Proxima Cloud&nbsp;CRM: підсумки 2026&nbsp;року
+Proxima Cloud&nbsp;CRM: итоги 2026&nbsp;года
+Proxima Cloud&nbsp;CRM: retrospectiva de&nbsp;2026
+
+A year of our pharma CRM: new clients, ten major releases, AI in daily field work, and a growing presence in Brazil and the United States.
+Підсумки року нашої CRM для фармацевтичних компаній: нові клієнти, десять великих релізів, AI у щоденній роботі з лікарями та дедалі помітніша присутність у Бразилії та США.
+Итоги года нашей CRM для фармацевтических компаний: новые клиенты, десять крупных релизов, AI в ежедневной работе с врачами и всё более заметное присутствие в Бразилии и США.
+Um ano do nosso CRM farmacêutico: novos clientes, dez grandes versões, IA no dia a dia do campo e uma presença crescente no Brasil e nos Estados Unidos.
+
+Language
+Мова
+Язык
+Idioma
+
+The year in numbers
+Рік у цифрах
+Год в цифрах
+O ano em números
+
+46
+
+new clients
+нових клієнтів
+новых клиентов
+novos clientes
+
+Each square is a company that chose Proxima Cloud CRM this year.
+Кожен квадрат — компанія, яка цього року обрала Proxima Cloud CRM.
+Каждый квадрат — компания, которая в этом году выбрала Proxima Cloud CRM.
+Cada quadrado é uma empresa que escolheu o Proxima Cloud CRM este ano.
+
+9 out of 10
+9 з 10
+9 из 10
+9 de 10
+
+medical representative satisfaction
+задоволеність медичних представників
+удовлетворённость медицинских представителей
+satisfação dos representantes
+
+The score comes from the people who work in the CRM every day.
+Оцінку поставили люди, які щодня працюють у CRM.
+Оценку поставили люди, которые каждый день работают в CRM.
+A nota vem de quem trabalha no CRM todos os dias.
+
+160+
+
+new features and improvements
+нових функцій і покращень
+новых функций и улучшений
+novos recursos e melhorias
+
+The top five bring AI, assistants, and analytics into daily work.
+П’ять головних — це AI, асистенти й аналітика для щоденної роботи.
+Пять главных — это AI, ассистенты и аналитика для ежедневной работы.
+Os cinco principais levam IA, assistentes e análises ao trabalho diário.
+
+Calls filled in by AI
+Візити заповнює AI
+Визиты заполняет AI
+Visitas preenchidas pela IA
+
+Tell the app or the browser how the call went, and AI completes the call card.
+Розкажіть застосунку чи браузеру, як пройшов візит, і AI заповнить його картку.
+Расскажите приложению или браузеру, как прошёл визит, и AI заполнит его карточку.
+Conte ao aplicativo ou ao navegador como foi a visita, e a IA preenche a ficha.
+
+Copilot for your reports
+Copilot для ваших звітів
+Copilot для ваших отчётов
+Copilot para seus relatórios
+
+Ask a business question in everyday words instead of searching through charts.
+Поставте запитання своїми словами, і не доведеться шукати відповідь у графіках.
+Задайте вопрос своими словами, и не придётся искать ответ в графиках.
+Faça uma pergunta de negócios com palavras simples, sem procurar a resposta em gráficos.
+
+AI MedRep Trainer
+
+Practice with a virtual doctor and get instant feedback on your answers.
+Потренуйтеся з віртуальним лікарем і одразу отримайте оцінку своїх відповідей.
+Потренируйтесь с виртуальным врачом и сразу получите оценку своих ответов.
+Pratique com um médico virtual e receba um retorno imediato sobre suas respostas.
+
+KPIs on the Home page
+KPI на головній сторінці
+KPI на главной странице
+KPIs na página inicial
+
+See how the cycle plan is going and what is left to do as soon as you open the CRM.
+Щойно відкриєте CRM, побачите, як виконується план циклу і що залишилося зробити.
+Как только откроете CRM, увидите, как выполняется план цикла и что осталось сделать.
+Ao abrir o CRM, veja como está o plano do ciclo e o que falta fazer.
+
+Reports on demand
+Звіти на вимогу
+Отчёты по запросу
+Relatórios sob demanda
+
+Refresh Power BI data when a decision can’t wait for the next scheduled update.
+Оновіть дані Power BI, коли рішення не може чекати планового оновлення.
+Обновите данные Power BI, когда решение не может ждать планового обновления.
+Atualize os dados do Power BI quando a decisão não pode esperar a próxima atualização programada.
+
+Say it once. The call card fills itself in.
+Скажіть один раз. Картка візиту заповниться сама.
+Скажите один раз. Карточка визита заполнится сама.
+Fale uma vez. A ficha da visita se preenche sozinha.
+
+With Voice-to-Call, a medical representative dictates how the meeting went, and AI puts each detail in the right field. The representative checks the card before it is saved.
+Із Voice-to-Call медичний представник диктує, як пройшла зустріч, а AI вносить кожну деталь у потрібне поле. Перед збереженням представник перевіряє картку.
+С Voice-to-Call медицинский представитель диктует, как прошла встреча, а AI вносит каждую деталь в нужное поле. Перед сохранением представитель проверяет карточку.
+Com o Voice-to-Call, o representante dita como foi a visita, e a IA coloca cada detalhe no campo certo. O representante confere a ficha antes de salvar.
+
+How Voice-to-Call works
+Як працює Voice-to-Call
+Как работает Voice-to-Call
+Como funciona o Voice-to-Call
+
+Example of a dictated call card
+Приклад надиктованої картки візиту
+Пример надиктованной карточки визита
+Exemplo de ficha de visita ditada
+
+I met Dr. Smith
+Зустріч із лікаркою Шевченко
+Встреча с доктором Ивановой
+Visitei a Dra. Silva
+
+at the city clinic.
+у міській клініці.
+в городской клинике.
+na clínica municipal.
+
+We discussed Product A,
+Ми обговорили Препарат А,
+Мы обсудили Препарат А,
+Falamos sobre o Produto A,
+
+she asked for two samples,
+лікарка попросила два зразки,
+врач попросила два образца,
+ela pediu duas amostras,
+
+and we will talk again on March 12.
+і ми знову поговоримо 12 березня.
+и мы снова поговорим 12 марта.
+e vamos conversar de novo em 12 de março.
+
+Call card (example)
+Картка візиту (приклад)
+Карточка визита (пример)
+Ficha da visita (exemplo)
+
+Ready for review
+Готово до перевірки
+Готово к проверке
+Pronta para revisão
+
+Listening
+Слухаю
+Слушаю
+Ouvindo
+
+Customer
+Клієнт
+Клиент
+Cliente
+
+Dr. Smith
+Лікарка Шевченко
+Доктор Иванова
+Dra. Silva
+
+Place
+Місце
+Место
+Local
+
+City clinic
+Міська клініка
+Городская клиника
+Clínica municipal
+
+Product
+Препарат
+Препарат
+Produto
+
+Product A
+Препарат А
+Препарат А
+Produto A
+
+Samples
+Зразки
+Образцы
+Amostras
+
+2
+
+Next call
+Наступний візит
+Следующий визит
+Próxima visita
+
+March 12
+12 березня
+12 марта
+12 de março
+
+Copilot
+
+Ask a business question in plain language and get reports and answers from your Power BI data.
+Поставте запитання звичайними словами й отримайте звіти та відповіді за вашими даними Power BI.
+Задайте вопрос обычными словами и получите отчёты и ответы по вашим данным Power BI.
+Faça uma pergunta de negócios em linguagem simples e receba relatórios e respostas dos seus dados do Power BI.
+
+See Copilot at work
+Подивитися Copilot у роботі
+Посмотреть Copilot в работе
+Veja o Copilot em ação
+
+SmartVisit
+
+Call data goes straight into the CRM and the dashboards.
+Дані візиту одразу потрапляють у CRM і на дашборди.
+Данные визита сразу попадают в CRM и на дашборды.
+Os dados da visita vão direto para o CRM e os dashboards.
+
+AI MedRep
+
+A trainer with role-play simulations, where medical representatives practice a conversation before they have it.
+Тренажер із рольовими симуляціями, у якому медичні представники відпрацьовують розмову ще до зустрічі.
+Тренажёр с ролевыми симуляциями, в котором медицинские представители отрабатывают разговор ещё до встречи.
+Um treinador com simulações, em que os representantes praticam a conversa antes de ela acontecer.
+
+See AI MedRep Trainer
+Переглянути AI MedRep Trainer
+Посмотреть AI MedRep Trainer
+Conheça o AI MedRep Trainer
+
+Built around the way each team works
+Підлаштовується під роботу кожної команди
+Подстраивается под работу каждой команды
+Feito para o jeito de trabalhar de cada equipe
+
+Custom Objects
+
+Administrators create their own objects for their company’s processes. The objects also work offline.
+Адміністратори створюють власні об’єкти під процеси своєї компанії. Об’єкти працюють і офлайн.
+Администраторы создают собственные объекты под процессы своей компании. Объекты работают и офлайн.
+Os administradores criam objetos próprios para os processos da empresa. Eles também funcionam offline.
+
+See examples
+Переглянути приклади
+Посмотреть примеры
+Veja exemplos
+
+Scorecard
+
+One performance ranking for field teams, built from weighted metrics. Administrators review new figures before representatives see them.
+Єдиний рейтинг результативності польових команд на основі зважених показників. Адміністратори перевіряють нові дані, перш ніж їх побачать представники.
+Единый рейтинг результативности полевых команд на основе взвешенных показателей. Администраторы проверяют новые данные, прежде чем их увидят представители.
+Um ranking único de desempenho das equipes de campo, com métricas ponderadas. Os administradores conferem os novos números antes de os representantes os verem.
+
+GeoForce
+
+Teams add their own map layers and balance territories inside an area they draw themselves.
+Команди додають на карту власні шари й балансують території в межах зони, яку самі на ній окреслили.
+Команды добавляют на карту собственные слои и балансируют территории в пределах зоны, которую сами на ней обвели.
+As equipes adicionam camadas próprias ao mapa e equilibram territórios dentro de uma área que elas mesmas desenham.
+
+Microsoft Teams meetings
+Зустрічі в Microsoft Teams
+Встречи в Microsoft Teams
+Reuniões no Microsoft Teams
+
+Representatives set up an online meeting straight from the call card.
+Представники створюють онлайн-зустріч прямо з картки візиту.
+Представители создают онлайн-встречу прямо из карточки визита.
+Os representantes marcam uma reunião online direto da ficha da visita.
+
+Recognized by AWS, audited by independent experts
+Визнання від AWS і незалежний аудит
+Признание от AWS и независимый аудит
+Reconhecida pela AWS, auditada por especialistas independentes
+
+May
+Травень
+Май
+Maio
+
+AWS Life Sciences Competency
+
+AWS experts reviewed our solutions and their architecture.
+Експерти AWS перевірили наші рішення та їхню архітектуру.
+Эксперты AWS проверили наши решения и их архитектуру.
+Especialistas da AWS avaliaram nossas soluções e a arquitetura delas.
+
+September
+Вересень
+Сентябрь
+Setembro
+
+AWS Rising Star Technology Partner of the Year
+
+A regional AWS Partner Award, presented in Zurich.
+Регіональна нагорода для партнерів AWS, яку вручили в Цюриху.
+Региональная награда для партнёров AWS, которую вручили в Цюрихе.
+Prêmio regional para parceiros da AWS, entregue em Zurique.
+
+November
+Листопад
+Ноябрь
+Novembro
+
+ISO/IEC 27001:2022 and ISO/IEC 27701:2025
+ISO/IEC 27001:2022 та ISO/IEC 27701:2025
+ISO/IEC 27001:2022 и ISO/IEC 27701:2025
+ISO/IEC 27001:2022 e ISO/IEC 27701:2025
+
+Updated certificates for information security and privacy after the annual audit.
+Після щорічного аудиту ми оновили сертифікати з інформаційної безпеки та захисту персональних даних.
+После ежегодного аудита мы обновили сертификаты по информационной безопасности и защите персональных данных.
+Certificados de segurança da informação e privacidade atualizados após a auditoria anual.
+
+Completed
+Завершено
+Завершено
+Concluído
+
+SOC 2
+
+An independent auditor examined our controls and issued the report.
+Незалежний аудитор перевірив наші засоби контролю та видав звіт.
+Независимый аудитор проверил наши средства контроля и выдал отчёт.
+Um auditor independente examinou nossos controles e emitiu o relatório.
+
+More results from the year
+Інші результати року
+Другие результаты года
+Outros resultados do ano
+
+No. 1
+№ 1
+№ 1
+Nº 1
+
+research agency in Ukraine by volume of marketing research, together with Medical Data Management. The ranking covers 2025.
+дослідницька компанія України за обсягом маркетингових досліджень, разом із Medical Data Management. Рейтинг за 2025 рік.
+исследовательская компания Украины по объёму маркетинговых исследований, вместе с Medical Data Management. Рейтинг за 2025 год.
+agência de pesquisa da Ucrânia em volume de pesquisa de marketing, junto com a Medical Data Management. O ranking é de 2025.
+
+10 releases
+10 релізів
+10 релизов
+10 versões
+
+from version 13 in January to version 22 in December, almost one every month.
+від версії 13 у січні до версії 22 у грудні, майже щомісяця.
+от версии 13 в январе до версии 22 в декабре, почти каждый месяц.
+da versão 13, em janeiro, à versão 22, em dezembro: quase uma por mês.
+
+5 minutes
+5 хвилин
+5 минут
+5 minutos
+
+is about what PharmXplorer AI needed in a demo to turn a question into a finished market presentation.
+приблизно за цей час PharmXplorer AI на демонстрації перетворив запитання на готову презентацію про ринок.
+примерно за это время PharmXplorer AI на демонстрации превратил вопрос в готовую презентацию о рынке.
+foi mais ou menos o tempo de que o PharmXplorer AI precisou, em uma demonstração, para transformar uma pergunta em uma apresentação de mercado pronta.
+
+5 clients
+5 клієнтів
+5 клиентов
+5 clientes
+
+whose CRM stories we shared: GSK Ukraine, Adamed Spain, Olpha, Grindeks, and Asfarma.
+чиї історії роботи з CRM ми розповіли: GSK Україна, Adamed Іспанія, Olpha, Grindeks і Asfarma.
+чьи истории работы с CRM мы рассказали: GSK Украина, Adamed Испания, Olpha, Grindeks и Asfarma.
+que contaram conosco suas histórias com o CRM: GSK Ucrânia, Adamed Espanha, Olpha, Grindeks e Asfarma.
+
+Buying the CRM became simpler
+Купити CRM стало простіше
+Купить CRM стало проще
+Ficou mais simples comprar o CRM
+
+Self-service on AWS Marketplace
+Самостійна купівля на AWS Marketplace
+Самостоятельная покупка на AWS Marketplace
+Autoatendimento no AWS Marketplace
+
+Clients buy their licenses themselves.
+Клієнти самі купують ліцензії.
+Клиенты сами покупают лицензии.
+Os clientes compram as licenças por conta própria.
+
+Pricing calculator
+Калькулятор вартості
+Калькулятор стоимости
+Calculadora de preços
+
+Compare license counts, contract lengths, and payment schedules.
+Порівняйте кількість ліцензій, строк договору та графік оплати.
+Сравните количество лицензий, срок договора и график оплаты.
+Compare o número de licenças, o prazo do contrato e a forma de pagamento.
+
+Concurrent agreements
+Кілька угод одночасно
+Несколько соглашений одновременно
+Contratos simultâneos
+
+Keep several active agreements for the product at once, for example for different teams.
+Можна мати кілька чинних угод на продукт водночас, наприклад для різних команд.
+Можно иметь несколько действующих соглашений на продукт одновременно, например для разных команд.
+Mantenha vários contratos ativos do produto ao mesmo tempo, por exemplo, para equipes diferentes.
+
+Events of 2026 and plans for 2027
+Події 2026 року та плани на 2027 рік
+События 2026 года и планы на 2027 год
+Eventos de 2026 e planos para 2027
+
+January
+Січень
+Январь
+Janeiro
+
+February
+Лютий
+Февраль
+Fevereiro
+
+March
+Березень
+Март
+Março
+
+April
+Квітень
+Апрель
+Abril
+
+June
+Червень
+Июнь
+Junho
+
+August
+Серпень
+Август
+Agosto
+
+October
+Жовтень
+Октябрь
+Outubro
+
+December
+Грудень
+Декабрь
+Dezembro
+
+Almaty
+Алмати
+Алматы
+Almaty
+
+Tashkent
+Ташкент
+Ташкент
+Tashkent
+
+São Paulo
+Сан-Паулу
+Сан-Паулу
+São Paulo
+
+Kyiv
+Київ
+Киев
+Kyiv
+
+Kyiv and online
+Київ та онлайн
+Киев и онлайн
+Kyiv e online
+
+Philadelphia
+Філадельфія
+Филадельфия
+Filadélfia
+
+Vienna
+Відень
+Вена
+Viena
+
+Eurasian Pharmaceutical Forum
+Євразійський фармацевтичний форум
+Евразийский фармацевтический форум
+Fórum Farmacêutico Eurasiático
+
+We met more than 200 industry leaders from Kazakhstan and Central Asia.
+Ми зустрілися з понад 200 лідерами галузі з Казахстану та Центральної Азії.
+Мы встретились с более чем 200 лидерами отрасли из Казахстана и Центральной Азии.
+Encontramos mais de 200 líderes do setor do Cazaquistão e da Ásia Central.
+
+Proxima Research business dinner
+Ділова вечеря Proxima Research
+Деловой ужин Proxima Research
+Jantar de negócios da Proxima Research
+
+Guests reviewed the market and set priorities for the year.
+Гості обговорили ринок і визначили пріоритети на рік.
+Гости обсудили рынок и определили приоритеты на год.
+Os convidados analisaram o mercado e definiram as prioridades do ano.
+
+ABRADILAN Conexão Farma
+
+Our Brazilian team took part in the 20th edition of the event.
+Захід відбувся вже у двадцятий раз, і наша бразильська команда взяла в ньому участь.
+Мероприятие прошло уже в двадцатый раз, и наша бразильская команда приняла в нём участие.
+Nossa equipe brasileira participou da 20ª edição do evento.
+
+Sales Force Effectiveness 2026
+
+International pharma leaders shared how they use AI in their sales teams.
+Керівники міжнародних фармкомпаній розповіли, як використовують AI у командах продажів.
+Руководители международных фармкомпаний рассказали, как используют AI в командах продаж.
+Líderes farmacêuticos internacionais contaram como usam IA nas equipes de vendas.
+
+International Pharmaceutical Forum of Uzbekistan
+Міжнародний фармацевтичний форум Узбекистану
+Международный фармацевтический форум Узбекистана
+Fórum Farmacêutico Internacional do Uzbequistão
+
+The forum brought together more than 250 participants from across Eurasia.
+Форум зібрав понад 250 учасників з усієї Євразії.
+Форум собрал более 250 участников со всей Евразии.
+O fórum reuniu mais de 250 participantes de toda a Eurásia.
+
+Proxima Research Client Day
+
+Clients and experts discussed whether AI is the future of CRM.
+Клієнти й експерти обговорили, чи за AI майбутнє CRM.
+Клиенты и эксперты обсудили, за AI ли будущее CRM.
+Clientes e especialistas discutiram se a IA é o futuro do CRM.
+
+Pharma Customer Engagement USA
+
+At this Reuters Events conference, we showed how data and AI support field teams.
+На цій конференції Reuters Events ми показали, як дані й AI допомагають польовим командам.
+На этой конференции Reuters Events мы показали, как данные и AI помогают полевым командам.
+Nesta conferência da Reuters Events, mostramos como dados e IA apoiam as equipes de campo.
+
+NEXT Pharma Summit
+
+We demonstrated the AI MedRep trainer to European pharma teams.
+Ми показали тренажер AI MedRep командам європейських фармкомпаній.
+Мы показали тренажёр AI MedRep командам европейских фармкомпаний.
+Demonstramos o treinador AI MedRep a equipes farmacêuticas europeias.
+
+Ukraine Pharmacy Summit
+
+We organized the summit on new opportunities and standards for pharmacies.
+Ми організували саміт про нові можливості та стандарти для аптек.
+Мы организовали саммит о новых возможностях и стандартах для аптек.
+Organizamos a cúpula sobre novas oportunidades e padrões para farmácias.
+
+Plans for 2027
+Плани на 2027 рік
+Планы на 2027 год
+Planos para 2027
+
+PharmBudget 2027
+
+PharmBudget Kazakhstan 2027
+
+On September 8, 2026, more than 200 professionals discussed budgets and the outlook for 2027.
+8 вересня 2026 року понад 200 фахівців обговорили бюджети та прогнози на 2027 рік.
+8 сентября 2026 года более 200 специалистов обсудили бюджеты и прогнозы на 2027 год.
+Em 8 de setembro de 2026, mais de 200 profissionais discutiram orçamentos e perspectivas para 2027.
+
+On September 16, 2026, companies and regulators discussed the market changes expected in 2027.
+16 вересня 2026 року компанії та регулятори обговорили, які зміни чекають на ринок у 2027 році.
+16 сентября 2026 года компании и регуляторы обсудили, какие изменения ждут рынок в 2027 году.
+Em 16 de setembro de 2026, empresas e reguladores discutiram as mudanças de mercado esperadas para 2027.
+
+Closer to clients in the Americas
+Ближче до клієнтів в обох Америках
+Ближе к клиентам в обеих Америках
+Mais perto dos clientes nas Américas
+
+From January 2027, instances can be deployed in the United States and Brazil.
+Із січня 2027 року CRM можна буде розгортати у США та Бразилії.
+С января 2027 года CRM можно будет разворачивать в США и Бразилии.
+A partir de janeiro de 2027, as instâncias podem ser implantadas nos Estados Unidos e no Brasil.
+
+Brazil
+Бразилія
+Бразилия
+Brasil
+
+Panorama Farmacêutico, a leading Brazilian pharma media platform, featured our approach to field work, digital channels, analytics, and AI.
+Panorama Farmacêutico, одне з провідних фармацевтичних медіа Бразилії, розповіло про наш підхід до польової роботи, цифрових каналів, аналітики та AI.
+Panorama Farmacêutico, одно из ведущих фармацевтических медиа Бразилии, рассказало о нашем подходе к полевой работе, цифровым каналам, аналитике и AI.
+O Panorama Farmacêutico, um dos principais portais do setor no Brasil, apresentou nossa abordagem para trabalho de campo, canais digitais, análises e IA.
+
+Read about the feature
+Прочитати про публікацію
+Прочитать о публикации
+Leia sobre a publicação
+
+United States
+США
+США
+Estados Unidos
+
+In Philadelphia, we joined more than 300 industry leaders at Reuters Events Pharma Customer Engagement USA. Proxima Research was on the official Expo Tour alongside IBM, and interested companies have already scheduled product demos.
+У Філадельфії ми разом із понад 300 лідерами галузі взяли участь у Reuters Events Pharma Customer Engagement USA. Proxima Research увійшла до офіційного Expo Tour поряд з IBM, а зацікавлені компанії вже запланували демонстрації продукту.
+В Филадельфии мы вместе с более чем 300 лидерами отрасли приняли участие в Reuters Events Pharma Customer Engagement USA. Proxima Research вошла в официальный Expo Tour наряду с IBM, а заинтересованные компании уже запланировали демонстрации продукта.
+Na Filadélfia, estivemos com mais de 300 líderes do setor no Reuters Events Pharma Customer Engagement USA. A Proxima Research fez parte do Expo Tour oficial ao lado da IBM, e empresas interessadas já agendaram demonstrações do produto.
+
+Read our key takeaways
+Прочитати наші висновки
+Прочитать наши выводы
+Leia nossas conclusões
+
+2026 was a remarkable year for Proxima Research Brazil, marked by business growth, stronger client relationships, and the expansion of our presence in the pharmaceutical market.
+2026 рік став знаковим для Proxima Research Brazil: бізнес зростав, відносини з клієнтами міцнішали, а наша присутність на фармацевтичному ринку ставала дедалі помітнішою.
+2026 год стал знаковым для Proxima Research Brazil: бизнес рос, отношения с клиентами крепли, а наше присутствие на фармацевтическом рынке становилось всё заметнее.
+2026 foi um ano marcante para a Proxima Research Brasil, com crescimento dos negócios, relações mais fortes com os clientes e expansão da nossa presença no mercado farmacêutico.
+
+We successfully strengthened our portfolio, expanded existing partnerships, attracted new business opportunities, and reinforced our reputation as a trusted technology partner.
+Ми посилили портфель рішень, розширили співпрацю з партнерами, знайшли нові можливості для бізнесу та зміцнили репутацію надійного технологічного партнера.
+Мы усилили портфель решений, расширили сотрудничество с партнёрами, нашли новые возможности для бизнеса и укрепили репутацию надёжного технологического партнёра.
+Fortalecemos nosso portfólio, ampliamos parcerias existentes, atraímos novas oportunidades de negócio e reforçamos nossa reputação como parceira de tecnologia de confiança.
+
+These achievements reflect our team's dedication, market expertise, and commitment to delivering innovative solutions that create real value for our clients.
+За цими досягненнями стоять віддана робота нашої команди, знання ринку та прагнення створювати інноваційні рішення, які дають клієнтам реальну користь.
+За этими достижениями стоят преданная работа нашей команды, знание рынка и стремление создавать инновационные решения, которые приносят клиентам реальную пользу.
+Essas conquistas refletem a dedicação da nossa equipe, o conhecimento do mercado e o compromisso de entregar soluções inovadoras que geram valor real para os clientes.
+
+Looking ahead to 2027, we are highly confident that the Brazilian pharmaceutical market will increasingly embrace our next-generation CRM, powered by AI and supported by our deep industry expertise.
+Ми впевнені, що у 2027 році бразильський фармацевтичний ринок дедалі частіше обиратиме нашу CRM нового покоління. Вона працює на основі AI, а за нею стоїть наш глибокий галузевий досвід.
+Мы уверены, что в 2027 году бразильский фармацевтический рынок будет всё чаще выбирать нашу CRM нового поколения. Она работает на основе AI, а за ней стоит наш глубокий отраслевой опыт.
+Olhando para 2027, temos muita confiança de que o mercado farmacêutico brasileiro vai adotar cada vez mais o nosso CRM de nova geração, com IA e apoiado por nosso profundo conhecimento do setor.
+
+With a strong foundation, an innovative portfolio, and an ambitious growth strategy, we are ready to take Proxima Research Brazil to the next level in 2027.
+У нас є міцна основа, інноваційний портфель і амбітна стратегія зростання, тож у 2027 році ми готові вивести Proxima Research Brazil на новий рівень.
+У нас есть прочная основа, инновационный портфель и амбициозная стратегия роста, поэтому в 2027 году мы готовы вывести Proxima Research Brazil на новый уровень.
+Com uma base sólida, um portfólio inovador e uma estratégia de crescimento ambiciosa, estamos prontos para levar a Proxima Research Brasil ao próximo nível em 2027.
+
+Carla Ferrari
+Карла Феррарі
+Карла Феррари
+Carla Ferrari
+
+Country Head Brazil, International Sales
+Керівниця бразильського напряму, міжнародні продажі
+Руководитель бразильского направления, международные продажи
+Country Head Brazil, International Sales
+
+The US life sciences industry is at a pivotal moment. Companies are making strategic CRM decisions today that will shape how their commercial and medical teams operate for the next decade. They deserve a real choice.
+Фармацевтичний ринок США переживає переломний момент. Сьогодні компанії ухвалюють стратегічні рішення щодо CRM, від яких залежатиме робота їхніх комерційних і медичних команд у найближчі десять років. І в них має бути реальний вибір.
+Фармацевтический рынок США переживает переломный момент. Сегодня компании принимают стратегические решения о CRM, от которых будет зависеть работа их коммерческих и медицинских команд в ближайшие десять лет. И у них должен быть реальный выбор.
+O setor de ciências da vida dos EUA vive um momento decisivo. As empresas estão tomando hoje decisões estratégicas de CRM que vão definir como suas equipes comerciais e médicas trabalharão na próxima década. Elas merecem uma escolha de verdade.
+
+In 2026, Proxima Research laid the foundation for its US expansion. In 2027, we are challenging the status quo by offering a compelling alternative to established industry platforms.
+У 2026 році Proxima Research заклала основу для розширення у США. У 2027 році ми кидаємо виклик звичному стану речей і пропонуємо гідну альтернативу відомим галузевим платформам.
+В 2026 году Proxima Research заложила основу для расширения в США. В 2027 году мы бросаем вызов привычному положению дел и предлагаем достойную альтернативу известным отраслевым платформам.
+Em 2026, a Proxima Research lançou as bases da sua expansão nos EUA. Em 2027, vamos desafiar o status quo com uma alternativa convincente às plataformas já estabelecidas no setor.
+
+With Proxima Cloud CRM, our ambition is to deliver greater flexibility, AI-powered productivity, and a more cost-effective approach to engagement with healthcare professionals and organizations.
+Наша мета — щоб Proxima Cloud CRM давала більше гнучкості, підвищувала продуктивність завдяки AI й допомагала з меншими витратами працювати з медичними фахівцями та закладами.
+Наша цель — чтобы Proxima Cloud CRM давала больше гибкости, повышала продуктивность благодаря AI и помогала с меньшими затратами работать с медицинскими специалистами и учреждениями.
+Com o Proxima Cloud CRM, nossa ambição é oferecer mais flexibilidade, produtividade com IA e uma abordagem mais econômica para o relacionamento com profissionais e organizações de saúde.
+
+We believe technology should adapt to the way our customers do business, not the other way around.
+Ми переконані: технології мають підлаштовуватися під роботу клієнтів, а не навпаки.
+Мы убеждены: технологии должны подстраиваться под работу клиентов, а не наоборот.
+Acreditamos que a tecnologia deve se adaptar à forma como nossos clientes trabalham, e não o contrário.
+
+We look forward to meeting you in the field, learning about your challenges, and earning your business.
+Будемо раді зустрітися з вами, дізнатися про ваші завдання та заслужити вашу довіру.
+Будем рады встретиться с вами, узнать о ваших задачах и заслужить ваше доверие.
+Esperamos encontrar você em campo, conhecer seus desafios e conquistar sua confiança.
+
+Roman Shovkun
+Роман Шовкун
+Роман Шовкун
+Roman Shovkun
+
+Chief Revenue Officer, USA, Proxima Research
+Директор з доходів, США, Proxima Research
+Директор по доходам, США, Proxima Research
+Chief Revenue Officer, USA, Proxima Research
+
+Our vision is to make Proxima Cloud CRM the platform of choice for pharmaceutical companies looking to improve sales force effectiveness. By combining market intelligence, field insights, and AI, we’ll help commercial leaders allocate resources more effectively, uncover growth opportunities, and measure the impact of their decisions.
+Наше завдання — зробити Proxima Cloud CRM платформою, яку обирають фармацевтичні компанії, щоб підвищити ефективність продажів. Ми поєднуємо ринкову аналітику, дані польових команд і AI, щоб допомогти комерційним керівникам ефективніше розподіляти ресурси, знаходити можливості для зростання та оцінювати результати своїх рішень.
+Наша задача — сделать Proxima Cloud CRM платформой, которую выбирают фармацевтические компании, чтобы повысить эффективность продаж. Мы объединяем рыночную аналитику, данные полевых команд и AI, чтобы помочь коммерческим руководителям эффективнее распределять ресурсы, находить возможности для роста и оценивать результаты своих решений.
+Nossa visão é fazer do Proxima Cloud CRM a plataforma preferida das empresas farmacêuticas que buscam aumentar a efetividade da força de vendas. Combinando inteligência de mercado, informações do campo e IA, ajudaremos líderes comerciais a alocar recursos com mais eficácia, descobrir oportunidades de crescimento e medir o impacto de suas decisões.
+
+Vadym Sukhostavskyi
+Вадим Сухоставський
+Вадим Сухоставский
+Vadym Sukhostavskyi
+
+BU Head SFE Product &amp; Services
+Керівник бізнес-підрозділу, продукти та послуги SFE
+Руководитель бизнес-подразделения, продукты и услуги SFE
+BU Head SFE Product &amp; Services
+
+Let’s plan your 2027
+Сплануймо ваш 2027 рік
+Давайте спланируем ваш 2027 год
+Vamos planejar o seu 2027
+
+Your best pharma CRM is already waiting for you.
+Ваша найкраща фарма CRM уже чекає на вас.
+Ваша лучшая фарма CRM уже ждёт вас.
+O melhor CRM farmacêutico para você já está à sua espera.
+
+Request a demo
+Замовити демо
+Заказать демо
+Solicitar uma demonstração
+
+View on AWS Marketplace
+Переглянути на AWS Marketplace
+Посмотреть на AWS Marketplace
+Ver no AWS Marketplace
+
+Thank you to everyone who made this year
+Дякуємо всім, завдяки кому цей рік вдався
+Спасибо всем, благодаря кому этот год удался
+Obrigado a todos que fizeram este ano
+
+Pause photos
+Зупинити фото
+Остановить фото
+Pausar fotos
+
+Play photos
+Запустити фото
+Запустить фото
+Reproduzir fotos
+
+Photos of the Proxima Research team and guests, first row
+Фото команди Proxima Research та гостей, перший ряд
+Фото команды Proxima Research и гостей, первый ряд
+Fotos da equipe da Proxima Research e convidados, primeira fileira
+
+Photos of the Proxima Research team and guests, second row
+Фото команди Proxima Research та гостей, другий ряд
+Фото команды Proxima Research и гостей, второй ряд
+Fotos da equipe da Proxima Research e convidados, segunda fileira
+
+Proxima Research team at the Client Day in São Paulo
+Команда Proxima Research на Client Day у Сан-Паулу
+Команда Proxima Research на Client Day в Сан-Паулу
+Equipe da Proxima Research no Client Day em São Paulo
+
+Hosts and guests of the New Year celebration in Almaty
+Господарі й гості новорічного свята в Алмати
+Хозяева и гости новогоднего праздника в Алматы
+Anfitriões e convidados da festa de Ano-Novo em Almaty
+
+On stage in Zurich with the AWS Rising Star award
+На сцені в Цюриху з нагородою AWS Rising Star
+На сцене в Цюрихе с наградой AWS Rising Star
+No palco em Zurique com o prêmio AWS Rising Star
+
+Proxima Research team at the booth in Philadelphia
+Команда Proxima Research біля стенда у Філадельфії
+Команда Proxima Research у стенда в Филадельфии
+Equipe da Proxima Research no estande na Filadélfia
+
+At the pharmaceutical forum in Tashkent
+На фармацевтичному форумі в Ташкенті
+На фармацевтическом форуме в Ташкенте
+No fórum farmacêutico em Tashkent
+
+Proxima Research team at the Lupa de Ouro awards in São Paulo
+Команда Proxima Research на премії Lupa de Ouro у Сан-Паулу
+Команда Proxima Research на премии Lupa de Ouro в Сан-Паулу
+Equipe da Proxima Research no prêmio Lupa de Ouro em São Paulo
+
+On stage at PharmBudget Kazakhstan in Almaty
+На сцені PharmBudget Kazakhstan в Алмати
+На сцене PharmBudget Kazakhstan в Алматы
+No palco do PharmBudget Kazakhstan em Almaty
+
+Selfie with the AWS award in Zurich
+Селфі з нагородою AWS у Цюриху
+Селфи с наградой AWS в Цюрихе
+Selfie com o prêmio da AWS em Zurique
+
+Hosts and speakers of the Client Day in São Paulo
+Ведучі та спікери Client Day у Сан-Паулу
+Ведущие и спикеры Client Day в Сан-Паулу
+Anfitriões e palestrantes do Client Day em São Paulo
+
+Proxima Research team at the Eurasian Pharmaceutical Forum in Almaty
+Команда Proxima Research на Євразійському фармацевтичному форумі в Алмати
+Команда Proxima Research на Евразийском фармацевтическом форуме в Алматы
+Equipe da Proxima Research no Fórum Farmacêutico Eurasiático em Almaty
+
+Proxima Research Brazil team at ABRADILAN Conexão Farma
+Команда Proxima Research Brazil на ABRADILAN Conexão Farma
+Команда Proxima Research Brazil на ABRADILAN Conexão Farma
+Equipe da Proxima Research Brasil na ABRADILAN Conexão Farma
+
+Expo tour at the Proxima Research booth in Philadelphia
+Експотур біля стенда Proxima Research у Філадельфії
+Экспотур у стенда Proxima Research в Филадельфии
+Expo Tour no estande da Proxima Research na Filadélfia
+
+With the AWS award in Zurich
+З нагородою AWS у Цюриху
+С наградой AWS в Цюрихе
+Com o prêmio da AWS em Zurique
+
+At the Lupa de Ouro anniversary in São Paulo
+На ювілеї Lupa de Ouro у Сан-Паулу
+На юбилее Lupa de Ouro в Сан-Паулу
+No aniversário do Lupa de Ouro em São Paulo
+
+April 2027
+Квітень 2027
+Апрель 2027
+Abril de 2027
+
+In 2027
+У 2027 році
+В 2027 году
+Em 2027
+
+Sales Force Effectiveness 2027
+
+We meet again to talk about what makes pharma sales teams effective.
+Знову зустрінемося, щоб поговорити про ефективність команд продажів у фармі.
+Снова встретимся, чтобы поговорить об эффективности команд продаж в фарме.
+Vamos nos reunir de novo para falar do que torna eficazes as equipes de vendas farmacêuticas.
+
+Reuters Events
+
+We will be there again to meet pharma leaders and show our CRM.
+Ми знову приїдемо, щоб зустрітися з лідерами фармринку та показати нашу CRM.
+Мы снова приедем, чтобы встретиться с лидерами фармрынка и показать нашу CRM.
+Estaremos lá novamente para encontrar líderes do setor farmacêutico e mostrar nosso CRM.
+
+We are coming back to meet European pharma teams.
+Ми повертаємося, щоб зустрітися з командами європейських фармкомпаній.
+Мы возвращаемся, чтобы встретиться с командами европейских фармкомпаний.
+Voltaremos para encontrar equipes farmacêuticas europeias.
+
+More pharma events
+Інші фармацевтичні події
+Другие фармацевтические события
+Outros eventos farmacêuticos
+
+From large conferences to small local meetings. We will announce the dates.
+Від великих конференцій до невеликих локальних зустрічей. Дати повідомимо згодом.
+От крупных конференций до небольших локальных встреч. Даты сообщим позже.
+De grandes conferências a pequenos encontros locais. Divulgaremos as datas.
