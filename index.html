@@ -151,10 +151,10 @@ body{margin:0;background:#fff}
 .pyr26 .pyr-feats-in{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(32px,5vw,80px)}
 .pyr26 .pyr-feats-head h2{font-size:clamp(24px,2.2vw,32px)}
 .pyr26 .pyr-feats-head p{margin-top:20px;max-width:20em;color:var(--soft)}
-.pyr26 .pyr-feats-list{display:grid;grid-template-columns:1fr 1fr;gap:36px 40px;margin:0;padding:0}
-.pyr26 .pyr-feats-list li{position:relative;margin:0;padding:0 0 0 28px}
+.pyr26 .pyr-feats-list{display:grid;gap:40px;margin:0;padding:0}
+.pyr26 .pyr-feats-list li{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:6px 32px;margin:0;padding:0 0 0 28px}
 .pyr26 .pyr-feats-list li::before{content:"";position:absolute;left:0;top:8px;width:12px;height:12px;background:var(--blue)}
-.pyr26 .pyr-feats-list p{margin-top:6px;color:var(--soft)}
+.pyr26 .pyr-feats-list p{margin-top:0;color:var(--soft)}
 .pyr26 .pyr-track h3 a{color:inherit}
 
 /* Entrances and exits: rise in from below, leave upwards. */
@@ -213,7 +213,8 @@ body{margin:0;background:#fff}
   .pyr26 .pyr-voice-grid{gap:20px}
   .pyr26 .pyr-feats-in{grid-template-columns:minmax(0,1fr);gap:40px}
   .pyr26 .pyr-feats-head p{margin-top:10px}
-  .pyr26 .pyr-feats-list{grid-template-columns:minmax(0,1fr);gap:24px}
+  .pyr26 .pyr-feats-list{gap:24px}
+  .pyr26 .pyr-feats-list li{grid-template-columns:minmax(0,1fr)}
   .pyr26 .pyr-voice h2{font-size:30px}
   .pyr26 .pyr-voice-copy p{font-size:16px;line-height:1.5;margin-top:12px}
   .pyr26 .pyr-wave{height:28px}
@@ -274,20 +275,15 @@ body{margin:0;background:#fff}
 <section class="pyr-feats">
   <div class="pyr-wrap pyr-feats-in">
     <div class="pyr-feats-head">
-      <h2><span class="pyr-num">34</span> new features</h2>
-      <p>These ten make the biggest difference to everyday work.</p>
+      <h2><span class="pyr-num">160+</span> new features and improvements</h2>
+      <p>The top five bring AI, assistants, and analytics into daily work.</p>
     </div>
     <ul class="pyr-feats-list">
-      <li><h3>Calls written up by AI</h3><p>Record the conversation, and AI prepares the call results. Less typing after every call.</p></li>
-      <li><h3>Copilot in Power BI</h3><p>Ask about your sales and field data in plain language and get an answer right away.</p></li>
-      <li><h3>Custom Objects that work offline</h3><p>Add your own data and processes to the CRM without code, and use them even without a connection.</p></li>
-      <li><h3>Reports on demand</h3><p>Refresh Power BI reports when a decision can’t wait for the next scheduled update.</p></li>
-      <li><h3>Balanced territories</h3><p>GeoForce divides the map into areas, so you can share the workload fairly.</p></li>
-      <li><h3>Doctor schedules</h3><p>Plan calls for the hours when the doctor is available.</p></li>
-      <li><h3>Stock from the order card</h3><p>Record pharmacy stock while taking an order, and see where products are running low.</p></li>
-      <li><h3>Automatic phone call log</h3><p>Phone calls are saved in the CRM with their time, length, and status.</p></li>
-      <li><h3>One-tap navigation</h3><p>Open the route to a client straight from the card.</p></li>
-      <li><h3>Material Manager on the web</h3><p>Manage samples and promotional materials from any browser.</p></li>
+      <li><h3>Calls filled in by AI</h3><p>Tell the app or the browser how the call went, and AI completes the call card.</p></li>
+      <li><h3>Copilot for your reports</h3><p>Ask a business question in everyday words instead of searching through charts.</p></li>
+      <li><h3>AI MedRep Trainer</h3><p>Practice with a virtual doctor and get instant feedback on your answers.</p></li>
+      <li><h3>KPIs on the Home page</h3><p>See how the cycle plan is going and what is left to do as soon as you open the CRM.</p></li>
+      <li><h3>Reports on demand</h3><p>Refresh Power BI data when a decision can’t wait for the next scheduled update.</p></li>
     </ul>
   </div>
 </section>
