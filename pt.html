@@ -558,7 +558,7 @@ body{margin:0;background:#fff}
   }
 
   /* ---------- 1. Hero: the white square of the logo opens into the page ---------- */
-  var intro = still ? 1 : 0;
+  var intro = still ? 1 : 0, langs = $('.pyr-langs');
   function hero(c, p) {
     var g = fit(c), x = g.x, w = g.w, h = g.h;
     x.fillStyle = NIGHT; x.fillRect(0, 0, w, h);
@@ -574,7 +574,7 @@ body{margin:0;background:#fff}
     }
     x.globalAlpha = 1;
     var size = g.small ? Math.min(w * 0.42, h * 0.25) : Math.min(w * 0.23, h * 0.4), u = size / 21.057;
-    var mx = g.small ? w / 2 - size / 2 : Math.min(w * 0.9, w / 2 + 500) - size, my = g.small ? h * 0.17 : h / 2 - size / 2;
+    var mx = g.small ? w / 2 - size / 2 : Math.min(w * 0.9, w / 2 + 500) - size, my = g.small ? Math.max(h * 0.17, langs.offsetTop + langs.offsetHeight + 20) : h / 2 - size / 2;
     /* the mark stays its size; only the white square grows until it is the page */
     var t = ease(seg(p, 0.05, 0.85));
     var q = function (a, b, sw, sh, col, dx, dy, at, grow) {
