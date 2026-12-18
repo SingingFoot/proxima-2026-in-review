@@ -7,9 +7,15 @@
 <title>Proxima Cloud CRM: 2026 in review</title>
 <meta name="description" content="New clients, ten major releases, AI in daily field work, and a growing presence in Brazil and the United States.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21'%3E%3Cpath fill='%23016baf' d='M0 0h21v21H0z'/%3E%3Cpath fill='%231a8fce' d='M10.5 10.4H21V21H10.5z'/%3E%3Cpath fill='%23fff' d='M5.4 5.4h5.1v5H5.4z'/%3E%3C/svg%3E">
-<link rel="preload" href="assets/fonts/roboto-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+/* early font download; browsers refuse it for files opened from disk */
+if (location.protocol !== 'file:') ['latin'].forEach(function (n) {
+  var l = document.createElement('link'); l.rel = 'preload'; l.as = 'font'; l.type = 'font/woff2'; l.crossOrigin = ''; l.href = 'assets/fonts/roboto-' + n + '.woff2'; document.head.appendChild(l);
+});
+</script>
 <style>
-@font-face{font-family:"Roboto PYR";src:url(assets/fonts/roboto-latin.woff2) format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:"Roboto PYR";src:url(assets/fonts/roboto-latin.woff2) format("woff2");font-weight:300 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:"Roboto PYR";src:url(assets/fonts/roboto-cyrillic.woff2) format("woff2");font-weight:300 700;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+2116}
 body{margin:0;background:#fff}
 .preview-logo{position:absolute;z-index:5;top:24px;left:max(clamp(20px,5vw,48px),calc(50% - 572px));width:150px}
 /* Proxima Cloud CRM: 2026 in review. Every rule is scoped to .pyr26, so the host theme stays untouched. */
@@ -47,6 +53,22 @@ body{margin:0;background:#fff}
 .pyr26 .pyr-hero-text{position:absolute;left:max(clamp(20px,5vw,48px),calc(50% - 572px));top:50%;width:min(46%,600px);transform:translateY(-50%)}
 .pyr26 .pyr-hero-text p{margin-top:24px;font-size:clamp(17px,1.25vw,18px);color:var(--ice);max-width:30em}
 
+/* Language switcher: a cross of two thin lines. The square marks the current language, as in the logo. */
+.pyr26 .pyr-langs{position:absolute;z-index:2;top:24px;right:max(clamp(20px,5vw,48px),calc(50% - 572px));display:grid;grid-template-columns:1fr 1fr;width:248px}
+.pyr26 .pyr-langs::before,.pyr26 .pyr-langs::after{content:"";position:absolute;background:rgba(255,255,255,.6);pointer-events:none}
+.pyr26 .pyr-langs::before{left:50%;top:0;bottom:0;width:1px}
+.pyr26 .pyr-langs::after{top:50%;left:0;right:0;height:1px}
+.pyr26 .pyr-langs a{position:relative;display:flex;align-items:center;justify-content:center;height:46px;margin:0;padding:0;color:#fff;font-size:17px;line-height:1.2;font-weight:400;text-decoration:none;transition:background-color .3s}
+.pyr26 .pyr-langs a:hover{background:rgba(255,255,255,.12)}
+.pyr26 .pyr-langs a:focus-visible{outline:2px solid #fff;outline-offset:-4px}
+.pyr26 .pyr-langs a[aria-current]{font-weight:700}
+.pyr26 .pyr-langs a[aria-current]::before{content:"";position:absolute;width:11px;height:11px;background:var(--sky)}
+.pyr26 .pyr-langs a:nth-child(-n+2)::before{bottom:0}
+.pyr26 .pyr-langs a:nth-child(n+3)::before{top:0}
+.pyr26 .pyr-langs a:nth-child(odd)::before{right:0}
+.pyr26 .pyr-langs a:nth-child(even)::before{left:0}
+.pyr26 .pyr-langs abbr{display:none;border:0;text-decoration:none}
+
 .pyr26 .pyr-cap p{margin-top:20px;max-width:26em;color:var(--soft);font-size:17px}
 .pyr26 .pyr-num{display:block;font-weight:700;color:var(--blue);font-size:clamp(56px,6.6vw,96px);line-height:1;letter-spacing:-.04em;margin-bottom:.12em;font-variant-numeric:tabular-nums;white-space:nowrap}
 .pyr26 .pyr-squares .pyr-cap h2{font-size:clamp(24px,2.2vw,32px)}
@@ -72,7 +94,7 @@ body{margin:0;background:#fff}
 .pyr26 .pyr-card-head{display:flex;justify-content:space-between;gap:16px;align-items:baseline}
 .pyr26 .pyr-status{color:var(--blue);font-size:16px}
 .pyr26 .pyr-card dl{margin-top:12px}
-.pyr26 .pyr-card dl div{display:grid;grid-template-columns:8em 1fr;padding:10px 0;border-top:1px solid #dfe9f0}
+.pyr26 .pyr-card dl div{display:grid;grid-template-columns:8.6em 1fr;padding:10px 0;border-top:1px solid #dfe9f0}
 .pyr26 .pyr-card dt{color:var(--soft);font-weight:400}
 .pyr26 .pyr-card dd{font-weight:500}
 .pyr26.is-live .pyr-said span{opacity:.45}
@@ -183,6 +205,7 @@ body{margin:0;background:#fff}
 .pyr26 .pyr-track li::before{content:"";position:absolute;z-index:1;left:0;top:0;width:20px;height:20px;background:var(--blue)}
 .pyr26 .pyr-track li::after{content:"";position:absolute;left:20px;right:-40px;top:9px;height:2px;background:#c9dce8}
 .pyr26 .pyr-track li:last-child::after{content:none}
+.pyr26 .pyr-track .pyr-next::before{background:var(--pale);box-shadow:inset 0 0 0 2px var(--blue)}
 .pyr26 .pyr-track h3{margin-top:4px}
 .pyr26 .pyr-track .pyr-city{margin-top:4px;font-weight:500}
 .pyr26 .pyr-track p{margin-top:8px;color:var(--soft)}
@@ -204,6 +227,10 @@ body{margin:0;background:#fff}
   .pyr26{font-size:17px}
   .pyr26 .pyr-hero-text{top:auto;bottom:9%;width:auto;right:20px;transform:none}
   .pyr26 .pyr-hero-text p{margin-top:16px}
+  .pyr26 .pyr-langs{width:116px;top:16px;right:20px}
+  .pyr26 .pyr-langs a{height:44px}
+  .pyr26 .pyr-langs span{display:none}
+  .pyr26 .pyr-langs abbr{display:inline}
   .pyr26.is-live .pyr-caps{right:20px;left:20px;width:auto}
   .pyr26.is-live .pyr-cap{top:8%;transform:none}
   .pyr26 .pyr-cap p{margin-top:10px}
@@ -235,7 +262,7 @@ body{margin:0;background:#fff}
   .pyr26 .pyr-vision .pyr-photo{width:132px}
 }
 /* Short screens: drop pinning where the content would not fit. */
-@media (max-height:600px){
+@media (max-height:600px),(max-width:860px) and (max-height:760px){
   .pyr26.is-live .pyr-voice{height:auto}
   .pyr26.is-live .pyr-voice .pyr-pin{position:relative;height:auto;padding:64px 0}
 }
@@ -249,6 +276,8 @@ body{margin:0;background:#fff}
 <section class="pyr-scene pyr-hero" data-scene="hero">
   <div class="pyr-pin">
     <canvas class="pyr-canvas" aria-hidden="true"></canvas>
+    
+    <nav class="pyr-langs" aria-label="Language"><a href="index.html" lang="en" hreflang="en" aria-label="English" aria-current="page"><span>English</span><abbr>EN</abbr></a><a href="uk.html" lang="uk" hreflang="uk" aria-label="Українська"><span>Українська</span><abbr>UA</abbr></a><a href="ru.html" lang="ru" hreflang="ru" aria-label="Русский"><span>Русский</span><abbr>RU</abbr></a><a href="pt.html" lang="pt-BR" hreflang="pt-BR" aria-label="Português"><span>Português</span><abbr>PT</abbr></a></nav>
     <div class="pyr-hero-text">
       <h1>Proxima Cloud&nbsp;CRM: 2026&nbsp;in&nbsp;review</h1>
       <p>New clients, ten major releases, AI in daily field work, and a growing presence in Brazil and the United States.</p>
@@ -300,7 +329,7 @@ body{margin:0;background:#fff}
         <div class="pyr-wave" aria-hidden="true"></div>
         <p class="pyr-said"><span data-f="0">I met Dr. Silva</span> <span data-f="1">at the city clinic.</span> <span data-f="2">We discussed Product A,</span> <span data-f="3">she asked for two samples,</span> <span data-f="4">and we will talk again on March 12.</span></p>
         <div class="pyr-card">
-          <p class="pyr-card-head"><strong>Call card (example)</strong> <span class="pyr-status">Ready for review</span></p>
+          <p class="pyr-card-head"><strong>Call card (example)</strong> <span class="pyr-status" data-live="Listening">Ready for review</span></p>
           <dl>
             <div><dt>Customer</dt><dd>Dr. Silva</dd></div>
             <div><dt>Place</dt><dd>City clinic</dd></div>
@@ -383,7 +412,7 @@ body{margin:0;background:#fff}
 <section class="pyr-scene pyr-events" data-scene="events">
   <div class="pyr-pin">
     <div class="pyr-events-in">
-      <h2 class="pyr-wrap">Where we met in 2026</h2>
+      <h2 class="pyr-wrap">Events of 2026 and plans for 2027</h2>
       <ol class="pyr-track">
         <li><span class="pyr-when">January</span><h3>Eurasian Pharmaceutical Forum</h3><p class="pyr-city">Almaty</p><p>We met more than 200 industry leaders from Kazakhstan and Central Asia.</p></li>
         <li><span class="pyr-when">February</span><h3>Proxima business dinner</h3><p class="pyr-city">Tashkent</p><p>Guests reviewed the market and set priorities for the year.</p></li>
@@ -391,17 +420,17 @@ body{margin:0;background:#fff}
         <li><span class="pyr-when">April</span><h3>Sales Force Effectiveness 2026</h3><p class="pyr-city">Kyiv and online</p><p>International pharma leaders shared how they use AI in their sales teams.</p></li>
         <li><span class="pyr-when">June</span><h3>International Pharmaceutical Forum of Uzbekistan</h3><p class="pyr-city">Tashkent</p><p>The forum brought together more than 250 participants from across Eurasia.</p></li>
         <li><span class="pyr-when">August</span><h3>Proxima Client Day</h3><p class="pyr-city">São Paulo</p><p>Clients and experts discussed whether AI is the future of CRM.</p></li>
-        <li><span class="pyr-when">September</span><h3>PharmBudget Ukraine</h3><p class="pyr-city">Kyiv</p><p>In September 2026, more than 200 professionals discussed pharma budgets for 2027.</p></li>
-        <li><span class="pyr-when">September</span><h3>PharmBudget Kazakhstan</h3><p class="pyr-city">Almaty</p><p>In September 2026, companies and regulators discussed the market changes expected in 2027.</p></li>
         <li><span class="pyr-when">October</span><h3><a href="https://proximacloudcrm.com/blog/proxima-cloud-crm-expands-its-u-s-presence-key-takeaways-from-pharma-customer-engagement-usa-2026/">Pharma Customer Engagement USA</a></h3><p class="pyr-city">Philadelphia</p><p>At this Reuters Events conference, we showed how data and AI support field teams.</p></li>
         <li><span class="pyr-when">October</span><h3>NEXT Pharma Summit</h3><p class="pyr-city">Vienna</p><p>We demonstrated the AI MedRep trainer to European pharma teams.</p></li>
         <li><span class="pyr-when">December</span><h3>Ukraine Pharmacy Summit</h3><p class="pyr-city">Kyiv</p><p>We organized the summit on new opportunities and standards for pharmacies.</p></li>
+        <li class="pyr-next"><span class="pyr-when">Plans for 2027</span><h3>PharmBudget 2027</h3><p class="pyr-city">Kyiv</p><p>On September 8, 2026, more than 200 professionals discussed budgets and the outlook for 2027.</p></li>
+        <li class="pyr-next"><span class="pyr-when">Plans for 2027</span><h3>PharmBudget Kazakhstan 2027</h3><p class="pyr-city">Almaty</p><p>On September 16, 2026, companies and regulators discussed the market changes expected in 2027.</p></li>
       </ol>
     </div>
   </div>
 </section>
 
-<section class="pyr-scene pyr-map" data-scene="map">
+<section class="pyr-scene pyr-map" data-scene="map" data-city="Philadelphia">
   <div class="pyr-pin">
     <canvas class="pyr-canvas" aria-hidden="true"></canvas>
     <div class="pyr-caps">
@@ -475,7 +504,7 @@ body{margin:0;background:#fff}
 <section class="pyr-people">
   <div class="pyr-wrap pyr-people-head">
     <h2>Thank you to everyone who made this year</h2>
-    <button type="button" class="pyr-pause" hidden>Pause photos</button>
+    <button type="button" class="pyr-pause" data-play="Play photos" hidden>Pause photos</button>
   </div>
   <div class="pyr-reel" tabindex="0" role="region" aria-label="Photos of the Proxima team and guests, first row"><ul><li><img loading="lazy" src="assets/img/team/sao-paulo-client-day-team.webp" width="560" height="373" decoding="async" draggable="false" alt="Proxima team at the Client Day in São Paulo"></li><li><img loading="lazy" src="assets/img/team/almaty-new-year.webp" width="560" height="373" decoding="async" draggable="false" alt="Hosts and guests of the New Year celebration in Almaty"></li><li><img loading="lazy" src="assets/img/team/zurich-aws-stage.webp" width="560" height="373" decoding="async" draggable="false" alt="On stage in Zurich with the AWS Rising Star award"></li><li><img loading="lazy" src="assets/img/team/philadelphia-booth.webp" width="560" height="373" decoding="async" draggable="false" alt="Proxima team at the booth in Philadelphia"></li><li><img loading="lazy" src="assets/img/team/tashkent-forum.webp" width="560" height="373" decoding="async" draggable="false" alt="At the pharmaceutical forum in Tashkent"></li><li><img loading="lazy" src="assets/img/team/sao-paulo-lupa-de-ouro.webp" width="560" height="373" decoding="async" draggable="false" alt="Proxima team at the Lupa de Ouro awards in São Paulo"></li><li><img loading="lazy" src="assets/img/team/almaty-pharmbudget.webp" width="560" height="373" decoding="async" draggable="false" alt="On stage at PharmBudget Kazakhstan in Almaty"></li></ul></div>
   <div class="pyr-reel" data-dir="-1" tabindex="0" role="region" aria-label="Photos of the Proxima team and guests, second row"><ul><li><img loading="lazy" src="assets/img/team/zurich-aws-selfie.webp" width="560" height="373" decoding="async" draggable="false" alt="Selfie with the AWS award in Zurich"></li><li><img loading="lazy" src="assets/img/team/sao-paulo-client-day.webp" width="560" height="373" decoding="async" draggable="false" alt="Hosts and speakers of the Client Day in São Paulo"></li><li><img loading="lazy" src="assets/img/team/almaty-forum.webp" width="560" height="373" decoding="async" draggable="false" alt="Proxima team at the Eurasian Pharmaceutical Forum in Almaty"></li><li><img loading="lazy" src="assets/img/team/sao-paulo-abradilan.webp" width="560" height="373" decoding="async" draggable="false" alt="Proxima Brazil team at ABRADILAN Conexão Farma"></li><li><img loading="lazy" src="assets/img/team/philadelphia-expo-tour.webp" width="560" height="373" decoding="async" draggable="false" alt="Expo tour at the Proxima booth in Philadelphia"></li><li><img loading="lazy" src="assets/img/team/zurich-aws-award.webp" width="560" height="373" decoding="async" draggable="false" alt="With the AWS award in Zurich"></li><li><img loading="lazy" src="assets/img/team/sao-paulo-lupa-de-ouro-stage.webp" width="560" height="373" decoding="async" draggable="false" alt="At the Lupa de Ouro anniversary in São Paulo"></li></ul></div>
@@ -603,7 +632,7 @@ body{margin:0;background:#fff}
       if (X + v[2] + 12 + x.measureText(name).width < w) x.fillText(name, X + v[2] + 6, Y + s / 2);
       else { x.textAlign = 'right'; x.fillText(name, w - 10, Y + v[2] * 2.4); }
     };
-    city(-75.16, 39.95, 'Philadelphia', seg(toUs, 0.85, 1));
+    city(-75.16, 39.95, $('.pyr-map').getAttribute('data-city'), seg(toUs, 0.85, 1));
     x.globalAlpha = 1;
   }
 
@@ -647,7 +676,7 @@ body{margin:0;background:#fff}
     scenes[el.getAttribute('data-scene')] = { el: el, pin: $('.pyr-pin', el), canvas: $('canvas', el), caps: $$('.pyr-cap', el),
       body: $$('.pyr-caps,.pyr-stage,.pyr-voice-grid,.pyr-events-in,.pyr-vision figure', el) };
   });
-  var said = $$('.pyr-said span'), fields = $$('.pyr-card dd'), status = $('.pyr-status');
+  var said = $$('.pyr-said span'), fields = $$('.pyr-card dd'), status = $('.pyr-status'), READY = status.textContent;
   var words = [], wp = $('.pyr-words');
   if (!still) {
     var text = wp.textContent.split(' ');
@@ -663,8 +692,8 @@ body{margin:0;background:#fff}
   var draw = {
     hero: function (s, p) {
       hero(s.canvas, p);
-      var t = $('.pyr-hero-text'), o = 1 - seg(p, 0.08, 0.3);
-      t.style.opacity = o; t.style.translate = '0 ' + -(1 - o) * 32 + 'px'; t.style.visibility = o > 0 ? 'visible' : 'hidden';
+      var o = 1 - seg(p, 0.08, 0.3);
+      $$('.pyr-hero-text,.pyr-langs').forEach(function (t) { t.style.opacity = o; t.style.translate = '0 ' + -(1 - o) * 32 + 'px'; t.style.visibility = o > 0 ? 'visible' : 'hidden'; });
     },
     squares: function (s, p) {
       var a = seg(p, 0, 0.22), b = seg(p, 0.52, 0.72);
@@ -677,7 +706,7 @@ body{margin:0;background:#fff}
       setWave(t);
       said.forEach(function (e, i) { e.className = t > i / 5 + 0.02 ? 'on' : ''; });
       fields.forEach(function (e, i) { e.className = t > i / 5 + 0.14 ? 'on' : ''; });
-      status.textContent = t >= 1 ? 'Ready for review' : 'Listening';
+      status.textContent = t >= 1 ? READY : status.getAttribute('data-live');
     },
     map: function (s, p) {
       var b = ease(seg(p, 0.16, 0.36)), u = ease(seg(p, 0.6, 0.8));
@@ -780,7 +809,7 @@ body{margin:0;background:#fff}
 
   /* ---------- Team photos: two rows drifting in opposite directions, can be dragged or paused ---------- */
   function reels() {
-    var paused = false, btn = $('.pyr-pause'), list = $$('.pyr-reel').map(function (el) {
+    var paused = false, btn = $('.pyr-pause'), pause = btn.textContent, list = $$('.pyr-reel').map(function (el) {
       var ul = $('ul', el), o = { el: el, ul: ul, dir: +el.getAttribute('data-dir') || 1, x: 0, v: 0, hold: false, hover: false };
       $$('img', ul).forEach(function (i) { i.loading = 'eager'; });
       $$('li', ul).forEach(function (li) { var n = li.cloneNode(true); n.setAttribute('aria-hidden', 'true'); $('img', n).alt = ''; ul.appendChild(n); });
@@ -793,7 +822,7 @@ body{margin:0;background:#fff}
       return o;
     });
     btn.hidden = false;
-    btn.addEventListener('click', function () { paused = !paused; btn.textContent = paused ? 'Play photos' : 'Pause photos'; });
+    btn.addEventListener('click', function () { paused = !paused; btn.textContent = paused ? btn.getAttribute('data-play') : pause; });
     var seen = false, t = 0;
     function step(now) {
       if (!seen) return;
