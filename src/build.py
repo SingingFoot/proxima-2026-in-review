@@ -56,9 +56,9 @@ def schema(n, tag, t, d):
             'about': {'@type': 'SoftwareApplication', 'name': 'Proxima Cloud CRM', 'applicationCategory': 'BusinessApplication',
                       'operatingSystem': 'Web, iOS, Android', 'url': 'https://proximacloudcrm.com/', 'publisher': org}}
     return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False) + '</script>'
-guide = ['# SEO для сторінок на proximaresearch.com', '',
-         'Заголовок і опис не можна вбудувати в блок, тому впишіть їх у SEO-полях кожної сторінки у WordPress (Yoast, Rank Math тощо).',
-         'Зв’яжіть чотири сторінки як переклади одна одної, щоб сайт сам додав `hreflang`. Перевірте, що для них увімкнено показ у пошуку.', '']
+guide = ['# SEO fields', '',
+         'The title and description can\'t be part of the block, so enter them in the SEO fields of each page in WordPress (Yoast, Rank Math, or similar).',
+         'Link the four pages as translations of each other, so that the site adds `hreflang`. Make sure that search engines are allowed to index them.', '']
 done = []
 title, desc = re.search('<title>(.*?)</title>', rd('page.html'))[1], re.search('name="description" content="(.*?)"', rd('page.html'))[1]
 for n, (code, tag, _, _) in enumerate(LANGS):
@@ -70,7 +70,7 @@ for n, (code, tag, _, _) in enumerate(LANGS):
     seo = [f'<link rel="alternate" hreflang="{g}" href="{address(c)}">' for c, g, _, _ in LANGS] + [f'<link rel="alternate" hreflang="x-default" href="{address("en")}">']
     seo += [f'<meta property="og:{k}" content="{v}">' for k, v in (('type', 'article'), ('site_name', 'Proxima Research'), ('title', t), ('description', d), ('url', address(code)), ('image', PREVIEW + 'assets/img/share.jpg'), ('locale', {'en': 'en_US', 'uk': 'uk_UA', 'ru': 'ru_RU', 'pt': 'pt_BR'}[code]))]
     seo += ['<meta name="twitter:card" content="summary_large_image">', schema(n, tag, t, d)]
-    guide += [f'## {LANGS[n][3]}', '', f'- **Адреса:** {URLS[code]}', f'- **Заголовок (title):** {t}', f'- **Опис (meta description):** {d}', f'- **Головний ключ:** {KEYS[code][0]}', f'- **Додаткові ключі:** {", ".join(KEYS[code][1:])}', '']
+    guide += [f'## {LANGS[n][3]}', '', f'- **Address in the blog (suggested):** {URLS["blog-" + code]}', f'- **Address on proximaresearch.com (suggested):** {URLS[code]}', f'- **Title:** {t}', f'- **Meta description:** {d}', f'- **Main keyword:** {KEYS[code][0]}', f'- **Other keywords:** {", ".join(KEYS[code][1:])}', '']
     page = rd('page.html').replace('{{SEO}}', '\n'.join(seo)).replace(title, t).replace(desc, d).replace('{{LANG}}', tag)
     page = page.replace('{{FONTS}}', "['manrope-cyrillic', 'manrope-latin', 'roboto-cyrillic', 'roboto-latin']" if code in ('uk', 'ru') else "['manrope-latin', 'worksans-latin']").replace('{{CSS}}', css).replace('{{JS}}', js)
     f = R / FILES[code]

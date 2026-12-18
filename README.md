@@ -1,55 +1,53 @@
 # Proxima Cloud CRM: 2026 in review
 
-Односторінковий сайт з анімацією, що залежить від прокрутки. Без бібліотек і зовнішніх запитів.
+A one-page site with scroll-driven animation, in English, Ukrainian, Russian, and Brazilian Portuguese. No libraries.
 
-Перегляд: https://singingfoot.github.io/proxima-2026-in-review/
+Preview: https://singingfoot.github.io/proxima-2026-in-review/
 
-## Що тут є
+Ukrainian version of this file: [README.uk.md](README.uk.md)
 
-- `embed/proxima-2026-blog-….html`: готові блоки для блогу proximacloudcrm.com, по одному на мову.
-- `embed/proxima-2026-block-….html`: такі самі блоки для proximaresearch.com.
-- `embed/SEO.md`: заголовки, описи й ключові слова для пошуку.
-- `src/`: вихідний код і тексти. Змінюйте лише їх, решту створює `python3 src/build.py` (потрібен тільки Python 3, без пакетів).
-- `index.html`, `uk.html`, `ru.html`, `pt.html`, `assets/`: окрема версія для перегляду.
+## What is in the repository
 
-Публікуйте на одному сайті. Якщо потрібно на обох, вкажіть на копії `canonical` на основну сторінку, щоб вони не конкурували в пошуку.
+- `embed/proxima-2026-blog-….html`: ready-to-paste blocks for the proximacloudcrm.com blog, one per language.
+- `embed/proxima-2026-block-….html`: the same blocks for proximaresearch.com.
+- `embed/SEO.md`: page titles, descriptions, and keywords.
+- `src/`: source code and texts. Edit only these files. `python3 src/build.py` generates the rest (Python 3 only, no packages).
+- `index.html`, `uk.html`, `ru.html`, `pt.html`, `assets/`: the standalone preview.
 
-## Переглянути локально
+Publish on one site only. If the page must be on both, set a `canonical` on the copy that points to the main page, so that they don't compete in search.
 
-Відкрийте `index.html` подвійним кліком. Це англійська версія. Інші мови: `uk.html`, `ru.html`, `pt.html`. Між ними перемикає хрест угорі першого екрана.
+## Publish on the proximacloudcrm.com blog (WordPress + Elementor)
 
-## Вбудувати на proximaresearch.com (WordPress)
+Files: `embed/proxima-2026-blog-en.html`, `-uk`, `-ru`, `-pt`. Tested on a local copy of a blog article, not on the live site. You need administrator rights, because WordPress removes `<style>` and `<script>` for users without `unfiltered_html`.
 
-1. Створіть чотири сторінки, по одній на мову, з шаблоном на всю ширину, якщо він є. Впишіть їхні справжні адреси у `src/embed-urls.txt` (зараз там лише припущення) і виконайте `python3 src/build.py`, інакше перемикач мов вестиме не туди.
-2. Додайте блок **Custom HTML** («Власний HTML»).
-3. Вставте весь вміст файлу своєї мови: `embed/proxima-2026-block-en.html`, `-uk`, `-ru` або `-pt`. Стилі, скрипт і фото вже всередині.
+1. Create the post and its translations in WPML. Their addresses must match the `blog-…` lines in `src/embed-urls.txt`. The addresses there are suggestions: if yours differ, write them in that file and run `python3 src/build.py`. Otherwise the language switcher will open the wrong pages.
+2. In Elementor > Theme Builder, create a separate Single Post template that contains only a full-width Post Content widget, with no title and no featured image. In the display conditions, select only this post and its translations. The block also works in the standard template, but the blog title and cover image appear above it, and the page gets two H1 headings.
+3. In each post, add an HTML widget and paste the whole content of the file for that language. Styles, script, and photos are already inside.
+4. Fill in the category, the featured image (it is shown in the blog list), and the SEO fields from `embed/SEO.md`.
+5. Check the draft with Preview before you publish.
 
-- Заголовок, опис і ключові слова для пошуку чотирма мовами записано в `embed/SEO.md`: впишіть їх у SEO-полях сторінок.
-- Публікувати має адміністратор: WordPress вирізає `<style>` і `<script>` у користувачів без права `unfiltered_html`.
-- Стилі діють лише всередині `.pyr26` і не змінюють решту сайту. Кольори, кнопки й шрифти взято з proximacloudcrm.com: заголовки Manrope, текст Work Sans (українською та російською Roboto). На сайті, де цих шрифтів немає, замість них буде Roboto. Логотип Proxima Cloud CRM у кутку є лише на окремій сторінці, бо в блозі його показує шапка сайту.
-- Блок сам розтягується на всю ширину вікна.
-- **Швидше завантаження:** файл важить близько 500 КБ, бо фото всередині. Щоб зменшити його приблизно до 70 КБ, завантажте всі `.webp` з `assets/img/` і `assets/img/team/` в одну папку на сервері, виконайте `python3 src/build.py --images https://адреса/папки/` і вставте файли `embed/proxima-2026-block-linked-….html`.
-- Не вставляйте через iframe: анімація не бачитиме прокрутки сторінки.
+## Embed on proximaresearch.com (WordPress)
 
-## Опублікувати в блозі proximacloudcrm.com (WordPress + Elementor)
+1. Create four pages, one per language, with a full-width template if there is one. Write their real addresses in `src/embed-urls.txt` and run `python3 src/build.py`.
+2. Add a **Custom HTML** block.
+3. Paste the whole content of the file for that language: `embed/proxima-2026-block-en.html`, `-uk`, `-ru`, or `-pt`.
 
-Файли: `embed/proxima-2026-blog-en.html`, `-uk`, `-ru`, `-pt`. Перевірено на копії статті блогу. Потрібен адміністратор сайту.
+## Good to know
 
-1. Створіть допис і його переклади у WPML. Адреси мають збігатися з рядками `blog-…` у `src/embed-urls.txt`. Якщо адреси інші, впишіть їх там і виконайте `python3 src/build.py`.
-2. В Elementor > Theme Builder створіть окремий шаблон Single Post з одним віджетом Post Content на всю ширину, без заголовка й обкладинки. В умовах показу виберіть лише цей допис і його переклади. У звичайному шаблоні блок теж працює, але над ним стоятимуть заголовок і обкладинка блогу, і на сторінці буде два заголовки H1.
-3. У дописі додайте віджет HTML і вставте весь вміст файлу відповідної мови.
-4. Заповніть рубрику, обкладинку (її видно в списку блогу) і SEO-поля з `embed/SEO.md`.
-5. Спершу перегляньте чернетку через Preview, потім публікуйте.
+- All styles are scoped to `.pyr26` and don't affect the rest of the site. The block stretches to the full width of the window by itself.
+- Colors, buttons, and fonts follow proximacloudcrm.com: Manrope for headings, Work Sans for text (Roboto in Ukrainian and Russian). The embed blocks use the fonts of the host site and fall back to Roboto.
+- The Proxima Cloud CRM logo in the corner is only on the standalone pages. In the blog, the site header shows it.
+- **Smaller files:** each block is about 540 KB because the photos are inside. To make it much smaller, upload all `.webp` files from `assets/img/` and `assets/img/team/` to one folder on the server, run `python3 src/build.py --images https://address/of/folder/`, and paste the `-linked-` files from `embed/` instead.
+- Don't use an iframe: the animation can't see the page scroll from inside it.
 
-## GitHub Pages
+## Change the text
 
-Для перегляду потрібні лише `index.html`, `uk.html`, `ru.html`, `pt.html`, `assets/` і `.nojekyll`. У репозиторії: Settings > Pages > Deploy from a branch > `main`, `/ (root)`.
-У чотирьох сторінках стоїть `noindex`, тож пошуковики не показуватимуть тимчасову версію. У блоці для сайту його немає.
+English text is in `src/fragment.html`, translations are in `src/translations.txt` (four lines per text), and article links for each language are in `src/links.txt`. If you change an English text, change the first line of its entry in `translations.txt` too. If an entry is missing, the build stops and names it. Then run `python3 src/build.py`.
 
-## Змінити текст
+To remove a photo from the carousel, delete its `<li>` in `src/fragment.html` (section `pyr-people`) and rebuild.
 
-Англійський текст у `src/fragment.html`, переклади в `src/translations.txt` (чотири рядки на кожен текст), адреси статей чотирма мовами в `src/links.txt`. Якщо змінюєте англійський текст, змініть і перший рядок у перекладах: без цього збірка зупиниться й покаже, чого бракує. Потім виконайте `python3 src/build.py`. Сторінки чотирма мовами та `embed/` створюються автоматично. Стилі й скрипт вбудовано в `index.html`.
+## Preview locally
 
-## Фото в каруселі
+Open `index.html` in a browser. The cross at the top of the first screen switches languages.
 
-Стиснуті фото для сайту лежать у `assets/img/team/`. Оригіналів у репозиторії немає. Щоб прибрати фото, видаліть його `<li>` у `src/fragment.html` (секція `pyr-people`) і виконайте `python3 src/build.py`.
+The preview on GitHub Pages is built from `main`, `/ (root)`. Its four pages have `noindex`, so search engines don't show the temporary version. The embed blocks don't have it.
