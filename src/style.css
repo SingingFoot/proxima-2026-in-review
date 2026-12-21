@@ -175,7 +175,7 @@
 .pyr26 .pyr-glyph i{transition:opacity .5s cubic-bezier(.2,.7,.1,1)}
 
 .pyr26 .pyr-facts{padding:clamp(88px,11vw,152px) 0 0}
-.pyr26 .pyr-four{margin-top:clamp(36px,4vw,56px);display:grid;grid-template-columns:repeat(4,1fr);gap:40px clamp(24px,3vw,48px)}
+.pyr26 .pyr-four{margin-top:clamp(36px,4vw,56px);display:grid;grid-template-columns:repeat(3,1fr);gap:40px clamp(24px,3vw,48px)}
 .pyr26 .pyr-four li{margin:0;padding:0}
 .pyr26 .pyr-big{display:block;font-size:clamp(30px,3vw,42px);line-height:1.15;font-weight:800;letter-spacing:-.03em;color:var(--num);white-space:nowrap}
 .pyr26 .pyr-four p{margin-top:12px;color:var(--soft)}
@@ -240,7 +240,7 @@
   .pyr26 .pyr-rows p{grid-column:2}
   .pyr26 .pyr-glyph{width:64px;height:64px;align-self:start}
   .pyr26 .pyr-flip .pyr-photo{order:0}
-  .pyr26 .pyr-four{grid-template-columns:1fr 1fr}
+  .pyr26 .pyr-four{grid-template-columns:1fr}
   .pyr26 .pyr-big{font-size:clamp(20px,6.6vw,30px)}
   .pyr26 .pyr-track li{width:240px}
   .pyr26 .pyr-track{gap:40px 28px;margin-top:36px}
@@ -254,4 +254,3 @@
   .pyr26.is-live .pyr-voice{height:auto}
   .pyr26.is-live .pyr-voice .pyr-pin{position:relative;height:auto;padding:64px 0}
 }
-@media (max-width:340px){.pyr26 .pyr-four{grid-template-columns:1fr}}

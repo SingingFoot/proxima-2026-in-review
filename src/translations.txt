@@ -383,16 +383,6 @@ ten major versions, with updates and fixes between them. Every major version cam
 десять основных версий, а между ними обновления и исправления. Каждая основная версия вышла на всех трёх платформах: Web, iOS и Android.
 dez versões principais, com atualizações e correções entre elas. Cada versão principal saiu nas três plataformas: web, iOS e Android.
 
-5 minutes
-5 хвилин
-5 минут
-5 minutos
-
-is about what PharmXplorer AI needed in a demo to turn a question into a finished market presentation.
-приблизно за цей час PharmXplorer AI на демонстрації перетворив запитання на готову презентацію про ринок.
-примерно за это время PharmXplorer AI на демонстрации превратил вопрос в готовую презентацию о рынке.
-foi mais ou menos o tempo de que o PharmXplorer AI precisou, em uma demonstração, para transformar uma pergunta em uma apresentação de mercado pronta.
-
 5 clients
 5 клієнтів
 5 клиентов
