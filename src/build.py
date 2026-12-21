@@ -35,7 +35,7 @@ def tr(t, n):
     return t.replace(k, texts[k][n])
 def translate(html, n):
     # data-skip="pt" leaves an element out of the listed languages, for example a link to a page that has no translation.
-    html = re.sub(r'\s*<(\w+) data-skip="([^"]+)">.*?</\1>', lambda m: '' if LANGS[n][0] in m[2].split() else m[0].replace(f' data-skip="{m[2]}"', ''), html, flags=re.S)
+    html = re.sub(r'\s*<(\w+) data-skip="([^"]+)"[^>]*>.*?</\1>', lambda m: '' if LANGS[n][0] in m[2].split() else m[0].replace(f' data-skip="{m[2]}"', ''), html, flags=re.S)
     html = re.sub(r'>([^<>]+)<', lambda m: '>' + tr(m[1], n) + '<', html)
     html = re.sub(r'href="(https[^"]+)"', lambda m: 'href="' + link(m[1], n) + '"', html)
     return re.sub(r'(\s(?:alt|aria-label|data-live|data-play|data-city)=")([^"]+)"', lambda m: m[1] + tr(m[2], n) + '"', html)
